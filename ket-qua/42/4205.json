@@ -1008,11 +1008,11 @@
       "truc": "LOAI_SAN_PHAM_DA_KHAC",
       "daTri": true,
       "tap": [
-        "dây giày",
-        "thảm chùi chân"
+        "dây buộc giày",
+        "tấm lót (mats)"
       ],
       "mo": "NGHIA_THUONG",
-      "cauHoi": "Sản phẩm thuộc phân nhóm 4205.00 có phải là dây giày hoặc thảm chùi chân không?",
+      "cauHoi": "Sản phẩm thuộc phân nhóm 4205.00 có phải là dây buộc giày hoặc tấm lót (mats) không?",
       "trich": "- Dây buộc giày; tấm lót (mats)",
       "nguon": "bieu:42050010#1",
       "vanTay": "a40d2a7f7893d93cb3d580293c71a4529358c2c81af9b9bef2eb69c90d506794"
@@ -1027,10 +1027,10 @@
       "truc": "LOAI_SAN_PHAM_DA_KHAC",
       "daTri": true,
       "tap": [
-        "dây đai an toàn công nghiệp và dây đai ứng dụng trong ngành thủ công"
+        "dây đai an toàn và dây bảo vệ dùng trong công nghiệp"
       ],
       "mo": "NGHIA_THUONG",
-      "cauHoi": "Sản phẩm thuộc phân nhóm 4205.00 có phải là dây đai an toàn công nghiệp hoặc dây đai ứng dụng trong ngành thủ công không?",
+      "cauHoi": "Sản phẩm thuộc phân nhóm 4205.00 có phải là dây đai an toàn và dây bảo vệ dùng trong công nghiệp không?",
       "trich": "- Dây đai an toàn và dây bảo vệ dùng trong công nghiệp",
       "nguon": "bieu:42050020#1",
       "vanTay": "05f459ae2b46e0b465039abd100dfbb9813488270f2649bcf8a7881bf325f5f1"
@@ -1045,10 +1045,10 @@
       "truc": "LOAI_SAN_PHAM_DA_KHAC",
       "daTri": true,
       "tap": [
-        "dây hoặc sợi da thuộc dùng làm đồ trang sức hoặc làm các vật dụng cá nhân"
+        "dây hoặc dây tết bằng da thuộc dùng cho đồ trang sức hoặc sản phẩm trang điểm cá nhân"
       ],
       "mo": "NGHIA_THUONG",
-      "cauHoi": "Sản phẩm thuộc phân nhóm 4205.00 có phải là dây hoặc sợi da thuộc dùng làm đồ trang sức hoặc làm các vật dụng cá nhân không?",
+      "cauHoi": "Sản phẩm thuộc phân nhóm 4205.00 có phải là dây hoặc dây tết bằng da thuộc dùng cho đồ trang sức hoặc sản phẩm trang điểm cá nhân không?",
       "trich": "- Dây hoặc dây tết bằng da thuộc dùng cho đồ trang sức hoặc sản phẩm trang điểm cá nhân",
       "nguon": "bieu:42050030#1",
       "vanTay": "15952650edfead2f8eba9b36b2ce4136a02ac5c7f71bbc48767ac215427cb18d"
@@ -1063,7 +1063,7 @@
       "truc": "LOAI_SAN_PHAM_DA_KHAC",
       "daTri": true,
       "tap": [
-        "loại khác, được sử dụng trong máy móc hoặc thiết bị cơ khí hoặc cho mục đích kỹ thuật khác"
+        "sản phẩm khác dùng cho máy móc hoặc thiết bị cơ khí hoặc mục đích kỹ thuật khác"
       ],
       "mo": "MO_TA_HUONG_DAN",
       "cauHoi": "Sản phẩm thuộc phân nhóm 4205.00 có phải là loại được sử dụng trong máy móc hoặc thiết bị cơ khí hoặc cho mục đích kỹ thuật khác không?",
@@ -1072,6 +1072,65 @@
       "vanTay": "21628245724b30b5898157b9921d275f11511df2a8c058e47ec5a58a57bf6b6a",
       "moNguon": "nhom:4205:ct:2#1",
       "moNguonVanTay": "2e1803f047108c7970e298a922c6c92e53808bf08cd9a2b4451452bdb53c401c"
+    },
+    {
+      "id": "hs:bieu:42050040:8102",
+      "nut": "bieu:42050040",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "LOAI_SAN_PHAM_DA_KHAC",
+      "daTri": true,
+      "tap": [
+        "dây buộc giày; tấm lót (mats) (4205.00.10)",
+        "dây đai an toàn và dây bảo vệ dùng trong công nghiệp (4205.00.20)",
+        "dây hoặc dây tết bằng da thuộc dùng cho đồ trang sức hoặc sản phẩm trang điểm cá nhân (4205.00.30)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Sản phẩm dùng cho máy móc hoặc thiết bị cơ khí hoặc mục đích kỹ thuật khác có phải loại khác ngoài các mặt hàng thuộc các mã 4205.00.10, 4205.00.20 và 4205.00.30 không?",
+      "trich": "- Sản phẩm khác dùng cho máy móc hoặc thiết bị cơ khí hoặc mục đích kỹ thuật khác",
+      "nguon": "bieu:42050040#1",
+      "vanTay": "21628245724b30b5898157b9921d275f11511df2a8c058e47ec5a58a57bf6b6a"
+    },
+    {
+      "id": "hs:bieu:420500:8301",
+      "nut": "bieu:420500",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:42050040",
+        "bieu:42050010"
+      ],
+      "cach": "TRU",
+      "trich": "- Sản phẩm khác dùng cho máy móc hoặc thiết bị cơ khí hoặc mục đích kỹ thuật khác",
+      "nguon": "bieu:42050040#1",
+      "vanTay": "21628245724b30b5898157b9921d275f11511df2a8c058e47ec5a58a57bf6b6a"
+    },
+    {
+      "id": "hs:bieu:420500:8302",
+      "nut": "bieu:420500",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:42050040",
+        "bieu:42050020"
+      ],
+      "cach": "TRU",
+      "trich": "- Sản phẩm khác dùng cho máy móc hoặc thiết bị cơ khí hoặc mục đích kỹ thuật khác",
+      "nguon": "bieu:42050040#1",
+      "vanTay": "21628245724b30b5898157b9921d275f11511df2a8c058e47ec5a58a57bf6b6a"
+    },
+    {
+      "id": "hs:bieu:420500:8303",
+      "nut": "bieu:420500",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:42050040",
+        "bieu:42050030"
+      ],
+      "cach": "TRU",
+      "trich": "- Sản phẩm khác dùng cho máy móc hoặc thiết bị cơ khí hoặc mục đích kỹ thuật khác",
+      "nguon": "bieu:42050040#1",
+      "vanTay": "21628245724b30b5898157b9921d275f11511df2a8c058e47ec5a58a57bf6b6a"
     },
     {
       "id": "hs:bieu:42050090:8101",
@@ -1083,10 +1142,10 @@
       "truc": "LOAI_SAN_PHAM_DA_KHAC",
       "daTri": true,
       "tap": [
-        "dây giày, thảm chùi chân (4205.00.10)",
-        "dây đai an toàn công nghiệp và dây đai ứng dụng trong ngành thủ công (4205.00.20)",
-        "dây hoặc sợi da thuộc dùng làm đồ trang sức hoặc làm các vật dụng cá nhân (4205.00.30)",
-        "loại được sử dụng trong máy móc hoặc thiết bị cơ khí hoặc cho mục đích kỹ thuật khác (4205.00.40)"
+        "dây buộc giày; tấm lót (mats) (4205.00.10)",
+        "dây đai an toàn và dây bảo vệ dùng trong công nghiệp (4205.00.20)",
+        "dây hoặc dây tết bằng da thuộc dùng cho đồ trang sức hoặc sản phẩm trang điểm cá nhân (4205.00.30)",
+        "sản phẩm khác dùng cho máy móc hoặc thiết bị cơ khí hoặc mục đích kỹ thuật khác (4205.00.40)"
       ],
       "mo": "NGHIA_THUONG",
       "cauHoi": "Sản phẩm thuộc phân nhóm 4205.00 có phải loại khác ngoài các mã 4205.00.10, 4205.00.20, 4205.00.30 và 4205.00.40 không?",

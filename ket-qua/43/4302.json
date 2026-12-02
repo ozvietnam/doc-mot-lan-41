@@ -558,7 +558,7 @@
       "truc": "DANG_DA_VA_TRANG_THAI_GHEP_NOI",
       "daTri": true,
       "tap": [
-        "loại da nguyên con và các mẩu hoặc các mảnh cắt của chúng, đã ghép nối (kể cả da lông \"dropped\", tấm, dải hình chữ nhật, hình chữ thập, bao hình thang, phần thân áo lông bán thành phẩm không thêm vật liệu phụ trợ khác)"
+        "loại da nguyên con và các mẩu hoặc các mảnh cắt của chúng, đã ghép nối"
       ],
       "mo": "MO_TA_HUONG_DAN",
       "cauHoi": "Da lông đã thuộc hoặc chuội (da nguyên con hoặc các mẩu/mảnh cắt, kể cả da \"dropped\") đã được khâu ghép nối với nhau mà không thêm vật liệu phụ trợ khác phải không?",

@@ -761,6 +761,65 @@
       "moNguonVanTay": "dd7116b62a254c89e0ad6ec073d801715196d5da379bcd92d544f4e0384c3378"
     },
     {
+      "id": "hs:bieu:420340:8102",
+      "nut": "bieu:420340",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "LOAI_TRANG_PHUC_PHU_TRO",
+      "daTri": true,
+      "tap": [
+        "đồ phụ trợ quần áo khác"
+      ],
+      "mo": "DINH_NGHIA_LUAT",
+      "cauHoi": "Sản phẩm thuộc nhóm 42.03 có phải là đồ phụ trợ quần áo khác theo Chú giải 4 Chương 42 không?",
+      "trich": "- Đồ phụ trợ quần áo khác",
+      "nguon": "bieu:420340#1",
+      "vanTay": "1a0c451f9cdb95e095c80ec4217829a54fc59d97e48904e146b4fe83dc10b604",
+      "moNguon": "chuong:42:cg:4#1",
+      "moNguonVanTay": "dd7116b62a254c89e0ad6ec073d801715196d5da379bcd92d544f4e0384c3378"
+    },
+    {
+      "id": "hs:bieu:4203:8301",
+      "nut": "bieu:4203",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:420340",
+        "bieu:420310"
+      ],
+      "cach": "TRU",
+      "trich": "- Đồ phụ trợ quần áo khác",
+      "nguon": "bieu:420340#1",
+      "vanTay": "1a0c451f9cdb95e095c80ec4217829a54fc59d97e48904e146b4fe83dc10b604"
+    },
+    {
+      "id": "hs:bieu:4203:8302",
+      "nut": "bieu:4203",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:420340",
+        "bieu:42032"
+      ],
+      "cach": "TRU",
+      "trich": "- Đồ phụ trợ quần áo khác",
+      "nguon": "bieu:420340#1",
+      "vanTay": "1a0c451f9cdb95e095c80ec4217829a54fc59d97e48904e146b4fe83dc10b604"
+    },
+    {
+      "id": "hs:bieu:4203:8303",
+      "nut": "bieu:4203",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:420340",
+        "bieu:420330"
+      ],
+      "cach": "TRU",
+      "trich": "- Đồ phụ trợ quần áo khác",
+      "nguon": "bieu:420340#1",
+      "vanTay": "1a0c451f9cdb95e095c80ec4217829a54fc59d97e48904e146b4fe83dc10b604"
+    },
+    {
       "id": "hs:bieu:42034000:8101",
       "nut": "bieu:42034000",
       "loai": "DIEU_KIEN",
@@ -776,6 +835,26 @@
       ],
       "mo": "DINH_NGHIA_LUAT",
       "cauHoi": "Sản phẩm thuộc nhóm 42.03 có phải là đồ phụ trợ quần áo khác thuộc mã 4203.40.00 không?",
+      "trich": "- Đồ phụ trợ quần áo khác",
+      "nguon": "bieu:42034000#1",
+      "vanTay": "1a0c451f9cdb95e095c80ec4217829a54fc59d97e48904e146b4fe83dc10b604",
+      "moNguon": "chuong:42:cg:4#1",
+      "moNguonVanTay": "dd7116b62a254c89e0ad6ec073d801715196d5da379bcd92d544f4e0384c3378"
+    },
+    {
+      "id": "hs:bieu:42034000:8102",
+      "nut": "bieu:42034000",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "LOAI_TRANG_PHUC_PHU_TRO",
+      "daTri": true,
+      "tap": [
+        "đồ phụ trợ quần áo khác"
+      ],
+      "mo": "DINH_NGHIA_LUAT",
+      "cauHoi": "Sản phẩm thuộc mã 4203.40.00 có phải là đồ phụ trợ quần áo khác theo Chú giải 4 Chương 42 không?",
       "trich": "- Đồ phụ trợ quần áo khác",
       "nguon": "bieu:42034000#1",
       "vanTay": "1a0c451f9cdb95e095c80ec4217829a54fc59d97e48904e146b4fe83dc10b604",

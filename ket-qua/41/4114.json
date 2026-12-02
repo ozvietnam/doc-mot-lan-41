@@ -677,8 +677,8 @@
       "cap": 6,
       "ten": "- Da láng và da láng bằng màng mỏng được tạo trước; da nhũ kim loại",
       "laLoaiKhac": false,
-      "ketQua": "ĐÚNG",
-      "lyDoChuaChot": null,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "DIEM_MO_HO",
       "lyDo": "Xác định tự động bieu:411420 theo chuỗi điều kiện có định nghĩa/hướng dẫn dẫn nguồn hoặc ngưỡng số trên đường đi và bảng đối chiếu loại trừ anh em cùng cấp.",
       "cauHoi": "Hàng hóa có phải là da thuộc dầu (kể cả da thuộc dầu kết hợp), da láng, da láng bằng màng mỏng được tạo trước, hoặc da nhũ kim loại không? Hàng hóa có phải là da thuộc chỉ được bôi dầu sau khi thuộc bằng quy trình khác hoặc thuộc phèn/formaldehyde thông thường (thuộc nhóm 41.07, 41.12, 41.13) không? Hàng hóa có phải là da phủ tấm plastic tạo hình trước có độ dày lớp plastic trên 0,15 mm và bằng hoặc lớn hơn một nửa tổng chiều dày (thuộc Chương 39) không? Hàng hóa có phải là da thuộc tổng hợp đã được phủ vecni hoặc phủ kim loại thuộc nhóm 41.15 không? Hàng hóa có phải là da vụn hoặc phế liệu tương tự từ da sống thuộc nhóm 05.11 không? Hàng hóa có phải là da chim hoặc các phần da chim còn lông vũ hoặc lông tơ thuộc nhóm 05.05 hoặc nhóm 67.01 không? Hàng hóa có phải là da sống còn lông đã thuộc hoặc chuội thuộc Chương 43 không? Hàng hóa có phải là miếng da thuộc đã được cắt thành các hình dạng đặc biệt thuộc Chương 42 hoặc Chương 64 không? Hàng hóa là da láng (phủ vecni/dầu bóng/lớp plastic ≤ 0,15 mm bóng như gương), da láng bằng màng mỏng được tạo trước (phủ tấm plastic > 0,15 mm và < 1/2 tổng chiều dày, bóng như gương) hoặc da nhũ kim loại (phủ bột/lá kim loại) phải không?",
       "dieuKienIds": [

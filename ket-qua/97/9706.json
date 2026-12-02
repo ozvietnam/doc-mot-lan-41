@@ -933,5 +933,43 @@
       ]
     }
   ],
-  "diemMoHo": []
+  "diemMoHo": [
+    {
+      "id": "dmh:9706:pb:1",
+      "nut": "bieu:970610",
+      "loaiMoHo": "SOAT_5_LUAT_LUAT_1_4",
+      "cauHoi": "Cổ vật thuộc nhóm 97.06 có tuổi trên 250 năm (9706.10) hay trên 100 năm nhưng không quá 250 năm (9706.90), và việc sửa chữa/phục chế (nếu có) có còn giữ nguyên đặc tính ban đầu của đồ cổ không?",
+      "cachHieu": [
+        "Đồ cổ phải được chứng minh niên đại >100 năm hoặc >250 năm và dù có sửa chữa/phục chế nhưng vẫn giữ nguyên đặc tính ban đầu của đồ cổ.",
+        "Đồ cổ đã qua sửa chữa hoặc phục chế làm thay đổi đặc tính ban đầu thì không còn thuộc nhóm 97.06 mà phân loại theo nhóm hàng tương ứng."
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:9706#1",
+          "trich": "Đồ cổ có tuổi trên 100 năm",
+          "vanTay": "20ab0091f6ec540a92494c39f64ff571e6f351595cd0778228827746a2e180a5"
+        },
+        {
+          "idCau": "bieu:970610#1",
+          "trich": "- Có tuổi trên 250 năm",
+          "vanTay": "9496b75bb7e86fcdf5d6f56c9e7e6854b21c4c46b23b1ee94217000250337dfc"
+        },
+        {
+          "idCau": "bieu:970690#1",
+          "trich": "- Loại khác",
+          "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+        },
+        {
+          "idCau": "nhom:9706:ct:16#1",
+          "trich": "Nếu chúng vẫn giữ lại được đặc tính ban đầu thì nhóm này bao gồm cả đồ cổ đã được sửa chữa và phục chế. ",
+          "vanTay": "e56d7cc6b96fb7cdbca6861049e5eae9ded973908a9bee30415069e1803a5f3f"
+        },
+        {
+          "idCau": "nhom:9706:ct:16#2",
+          "trich": "Ví dụ các đồ đạc, giường tủ cổ được lắp thêm các bộ phận mới sản xuất (ví dụ dùng để gia cố hoặc sửa chữa); ",
+          "vanTay": "fc4734636df03f3b6d2a0faa363303fbfefeba6896091742ddd840892cf1feda"
+        }
+      ]
+    }
+  ]
 }

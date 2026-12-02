@@ -449,13 +449,31 @@
       "ve": 0,
       "phu": false,
       "kieu": "GIA_TRI",
-      "truc": "LOAI_DONG_VAT_VA_DANG_DA",
+      "truc": "DANG_DA_LONG_4301",
       "daTri": true,
       "tap": [
-        "của loài chồn vizôn, da nguyên con, có hoặc không có đầu, đuôi hoặc bàn chân"
+        "da nguyên con, có hoặc không có đầu, đuôi hoặc bàn chân"
       ],
       "mo": "NGHIA_THUONG",
-      "cauHoi": "Da lông sống có phải là da nguyên con (có hoặc không có đầu, đuôi hoặc bàn chân) của loài chồn vizôn không?",
+      "cauHoi": "Da lông sống có phải là da nguyên con, có hoặc không có đầu, đuôi hoặc bàn chân không?",
+      "trich": "- Của loài chồn vizôn, da nguyên con, có hoặc không có đầu, đuôi hoặc bàn chân",
+      "nguon": "bieu:430110#1",
+      "vanTay": "8ef98f703974509f5f7e997bb3c714d148b437fb0293006d74d831760265cd35"
+    },
+    {
+      "id": "hs:bieu:430110:8102",
+      "nut": "bieu:430110",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "LOAI_DONG_VAT_4301",
+      "daTri": true,
+      "tap": [
+        "của loài chồn vizôn"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Da lông sống nguyên con có phải của loài chồn vizôn không?",
       "trich": "- Của loài chồn vizôn, da nguyên con, có hoặc không có đầu, đuôi hoặc bàn chân",
       "nguon": "bieu:430110#1",
       "vanTay": "8ef98f703974509f5f7e997bb3c714d148b437fb0293006d74d831760265cd35"
@@ -467,13 +485,31 @@
       "ve": 0,
       "phu": false,
       "kieu": "GIA_TRI",
-      "truc": "LOAI_DONG_VAT_VA_DANG_DA",
+      "truc": "DANG_DA_LONG_4301",
       "daTri": true,
       "tap": [
-        "của loài chồn vizôn, da nguyên con, có hoặc không có đầu, đuôi hoặc bàn chân"
+        "da nguyên con, có hoặc không có đầu, đuôi hoặc bàn chân"
       ],
       "mo": "NGHIA_THUONG",
-      "cauHoi": "Da lông sống có phải là da nguyên con của loài chồn vizôn thuộc mã 4301.10.00 không?",
+      "cauHoi": "Da lông sống có phải là da nguyên con, có hoặc không có đầu, đuôi hoặc bàn chân không?",
+      "trich": "- Của loài chồn vizôn, da nguyên con, có hoặc không có đầu, đuôi hoặc bàn chân",
+      "nguon": "bieu:43011000#1",
+      "vanTay": "8ef98f703974509f5f7e997bb3c714d148b437fb0293006d74d831760265cd35"
+    },
+    {
+      "id": "hs:bieu:43011000:8102",
+      "nut": "bieu:43011000",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "LOAI_DONG_VAT_4301",
+      "daTri": true,
+      "tap": [
+        "của loài chồn vizôn"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Da lông sống nguyên con có phải của loài chồn vizôn không?",
       "trich": "- Của loài chồn vizôn, da nguyên con, có hoặc không có đầu, đuôi hoặc bàn chân",
       "nguon": "bieu:43011000#1",
       "vanTay": "8ef98f703974509f5f7e997bb3c714d148b437fb0293006d74d831760265cd35"
@@ -485,13 +521,31 @@
       "ve": 0,
       "phu": false,
       "kieu": "GIA_TRI",
-      "truc": "LOAI_DONG_VAT_VA_DANG_DA",
+      "truc": "DANG_DA_LONG_4301",
       "daTri": true,
       "tap": [
-        "của các giống cừu như: Astrakhan, Broadtail, Caracul, Ba Tư và các giống cừu tương tự, cừu Ấn Độ, Trung Quốc, Mông Cổ hoặc Tây Tạng, da nguyên con, có hoặc không có đầu, đuôi hoặc bàn chân"
+        "da nguyên con, có hoặc không có đầu, đuôi hoặc bàn chân"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Da lông sống có phải là da nguyên con, có hoặc không có đầu, đuôi hoặc bàn chân không?",
+      "trich": "- Của các giống cừu như: Astrakhan, Broadtail, Caracul, Ba Tư và các giống cừu tương tự, cừu Ấn Độ, Trung Quốc, Mông Cổ hoặc Tây Tạng, da nguyên con, có hoặc không có đầu, đuôi hoặc bàn chân",
+      "nguon": "bieu:430130#1",
+      "vanTay": "ce417e0e069a8aede085cc2624e3ac79590c182ab78a98154eb8826796f57ee8"
+    },
+    {
+      "id": "hs:bieu:430130:8102",
+      "nut": "bieu:430130",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "LOAI_DONG_VAT_4301",
+      "daTri": true,
+      "tap": [
+        "của các giống cừu như: Astrakhan, Broadtail, Caracul, Ba Tư và các giống cừu tương tự, cừu Ấn Độ, Trung Quốc, Mông Cổ hoặc Tây Tạng"
       ],
       "mo": "MO_TA_HUONG_DAN",
-      "cauHoi": "Da lông sống có phải là da nguyên con (có hoặc không có đầu, đuôi hoặc bàn chân) của các giống cừu Astrakhan, Broadtail, Caracul, Ba Tư và các giống cừu tương tự, cừu Ấn Độ, Trung Quốc, Mông Cổ hoặc Tây Tạng không?",
+      "cauHoi": "Da lông sống nguyên con có phải của các giống cừu Astrakhan, Broadtail, Caracul, Ba Tư và các giống cừu tương tự, cừu Ấn Độ, Trung Quốc, Mông Cổ hoặc Tây Tạng không?",
       "trich": "- Của các giống cừu như: Astrakhan, Broadtail, Caracul, Ba Tư và các giống cừu tương tự, cừu Ấn Độ, Trung Quốc, Mông Cổ hoặc Tây Tạng, da nguyên con, có hoặc không có đầu, đuôi hoặc bàn chân",
       "nguon": "bieu:430130#1",
       "vanTay": "ce417e0e069a8aede085cc2624e3ac79590c182ab78a98154eb8826796f57ee8",
@@ -505,13 +559,31 @@
       "ve": 0,
       "phu": false,
       "kieu": "GIA_TRI",
-      "truc": "LOAI_DONG_VAT_VA_DANG_DA",
+      "truc": "DANG_DA_LONG_4301",
       "daTri": true,
       "tap": [
-        "của các giống cừu như: Astrakhan, Broadtail, Caracul, Ba Tư và các giống cừu tương tự, cừu Ấn Độ, Trung Quốc, Mông Cổ hoặc Tây Tạng, da nguyên con, có hoặc không có đầu, đuôi hoặc bàn chân"
+        "da nguyên con, có hoặc không có đầu, đuôi hoặc bàn chân"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Da lông sống có phải là da nguyên con, có hoặc không có đầu, đuôi hoặc bàn chân không?",
+      "trich": "- Của các giống cừu như: Astrakhan, Broadtail, Caracul, Ba Tư và các giống cừu tương tự, cừu Ấn Độ, Trung Quốc, Mông Cổ hoặc Tây Tạng, da nguyên con, có hoặc không có đầu, đuôi hoặc bàn chân",
+      "nguon": "bieu:43013000#1",
+      "vanTay": "ce417e0e069a8aede085cc2624e3ac79590c182ab78a98154eb8826796f57ee8"
+    },
+    {
+      "id": "hs:bieu:43013000:8102",
+      "nut": "bieu:43013000",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "LOAI_DONG_VAT_4301",
+      "daTri": true,
+      "tap": [
+        "của các giống cừu như: Astrakhan, Broadtail, Caracul, Ba Tư và các giống cừu tương tự, cừu Ấn Độ, Trung Quốc, Mông Cổ hoặc Tây Tạng"
       ],
       "mo": "MO_TA_HUONG_DAN",
-      "cauHoi": "Da lông sống có phải là da nguyên con của các giống cừu Astrakhan, Broadtail, Caracul, Ba Tư và tương tự, cừu Ấn Độ, Trung Quốc, Mông Cổ hoặc Tây Tạng thuộc mã 4301.30.00 không?",
+      "cauHoi": "Da lông sống nguyên con có phải của các giống cừu Astrakhan, Broadtail, Caracul, Ba Tư và các giống cừu tương tự, cừu Ấn Độ, Trung Quốc, Mông Cổ hoặc Tây Tạng không?",
       "trich": "- Của các giống cừu như: Astrakhan, Broadtail, Caracul, Ba Tư và các giống cừu tương tự, cừu Ấn Độ, Trung Quốc, Mông Cổ hoặc Tây Tạng, da nguyên con, có hoặc không có đầu, đuôi hoặc bàn chân",
       "nguon": "bieu:43013000#1",
       "vanTay": "ce417e0e069a8aede085cc2624e3ac79590c182ab78a98154eb8826796f57ee8",
@@ -525,13 +597,31 @@
       "ve": 0,
       "phu": false,
       "kieu": "GIA_TRI",
-      "truc": "LOAI_DONG_VAT_VA_DANG_DA",
+      "truc": "DANG_DA_LONG_4301",
       "daTri": true,
       "tap": [
-        "của loài cáo, da nguyên con, có hoặc không có đầu, đuôi hoặc bàn chân"
+        "da nguyên con, có hoặc không có đầu, đuôi hoặc bàn chân"
       ],
       "mo": "NGHIA_THUONG",
-      "cauHoi": "Da lông sống có phải là da nguyên con (có hoặc không có đầu, đuôi hoặc bàn chân) của loài cáo không?",
+      "cauHoi": "Da lông sống có phải là da nguyên con, có hoặc không có đầu, đuôi hoặc bàn chân không?",
+      "trich": "- Của loài cáo, da nguyên con, có hoặc không có đầu, đuôi hoặc bàn chân",
+      "nguon": "bieu:430160#1",
+      "vanTay": "a3014aca0d2133c63499425c028a4646589facbaddccf3ccaf90f4b213593f0d"
+    },
+    {
+      "id": "hs:bieu:430160:8102",
+      "nut": "bieu:430160",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "LOAI_DONG_VAT_4301",
+      "daTri": true,
+      "tap": [
+        "của loài cáo"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Da lông sống nguyên con có phải của loài cáo không?",
       "trich": "- Của loài cáo, da nguyên con, có hoặc không có đầu, đuôi hoặc bàn chân",
       "nguon": "bieu:430160#1",
       "vanTay": "a3014aca0d2133c63499425c028a4646589facbaddccf3ccaf90f4b213593f0d"
@@ -543,13 +633,31 @@
       "ve": 0,
       "phu": false,
       "kieu": "GIA_TRI",
-      "truc": "LOAI_DONG_VAT_VA_DANG_DA",
+      "truc": "DANG_DA_LONG_4301",
       "daTri": true,
       "tap": [
-        "của loài cáo, da nguyên con, có hoặc không có đầu, đuôi hoặc bàn chân"
+        "da nguyên con, có hoặc không có đầu, đuôi hoặc bàn chân"
       ],
       "mo": "NGHIA_THUONG",
-      "cauHoi": "Da lông sống có phải là da nguyên con của loài cáo thuộc mã 4301.60.00 không?",
+      "cauHoi": "Da lông sống có phải là da nguyên con, có hoặc không có đầu, đuôi hoặc bàn chân không?",
+      "trich": "- Của loài cáo, da nguyên con, có hoặc không có đầu, đuôi hoặc bàn chân",
+      "nguon": "bieu:43016000#1",
+      "vanTay": "a3014aca0d2133c63499425c028a4646589facbaddccf3ccaf90f4b213593f0d"
+    },
+    {
+      "id": "hs:bieu:43016000:8102",
+      "nut": "bieu:43016000",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "LOAI_DONG_VAT_4301",
+      "daTri": true,
+      "tap": [
+        "của loài cáo"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Da lông sống nguyên con có phải của loài cáo không?",
       "trich": "- Của loài cáo, da nguyên con, có hoặc không có đầu, đuôi hoặc bàn chân",
       "nguon": "bieu:43016000#1",
       "vanTay": "a3014aca0d2133c63499425c028a4646589facbaddccf3ccaf90f4b213593f0d"
@@ -561,10 +669,10 @@
       "ve": 0,
       "phu": false,
       "kieu": "GIA_TRI",
-      "truc": "LOAI_DONG_VAT_VA_DANG_DA",
+      "truc": "DANG_DA_LONG_4301",
       "daTri": true,
       "tap": [
-        "da nguyên con, có hoặc không có đầu, đuôi hoặc bàn chân, của loài động vật khác"
+        "da nguyên con, có hoặc không có đầu, đuôi hoặc bàn chân"
       ],
       "mo": "NGHIA_THUONG",
       "cauHoi": "Da lông sống có phải là da nguyên con (có hoặc không có đầu, đuôi hoặc bàn chân) của loài động vật khác thuộc nhóm 43.01 không?",
@@ -579,12 +687,12 @@
       "ve": 0,
       "phu": true,
       "kieu": "GIA_TRI",
-      "truc": "LOAI_DONG_VAT_VA_DANG_DA",
+      "truc": "LOAI_DONG_VAT_4301",
       "daTri": true,
       "tap": [
-        "của loài chồn vizôn, da nguyên con (4301.10)",
-        "của các giống cừu Astrakhan, Broadtail, Caracul, Ba Tư và tương tự, cừu Ấn Độ, Trung Quốc, Mông Cổ hoặc Tây Tạng, da nguyên con (4301.30)",
-        "của loài cáo, da nguyên con (4301.60)"
+        "của loài chồn vizôn (4301.10)",
+        "của các giống cừu như: Astrakhan, Broadtail, Caracul, Ba Tư và các giống cừu tương tự, cừu Ấn Độ, Trung Quốc, Mông Cổ hoặc Tây Tạng (4301.30)",
+        "của loài cáo (4301.60)"
       ],
       "mo": "NGHIA_THUONG",
       "cauHoi": "Da lông sống nguyên con có thuộc các loài chồn vizôn (4301.10), các giống cừu nêu tại 4301.30 hoặc loài cáo (4301.60) không?",
@@ -636,17 +744,35 @@
       "nut": "bieu:43018000",
       "loai": "DIEU_KIEN",
       "ve": 0,
-      "phu": true,
+      "phu": false,
       "kieu": "GIA_TRI",
-      "truc": "LOAI_DONG_VAT_VA_DANG_DA",
+      "truc": "DANG_DA_LONG_4301",
       "daTri": true,
       "tap": [
-        "của loài chồn vizôn, da nguyên con (4301.10)",
-        "của các giống cừu Astrakhan, Broadtail, Caracul, Ba Tư và tương tự, cừu Ấn Độ, Trung Quốc, Mông Cổ hoặc Tây Tạng, da nguyên con (4301.30)",
-        "của loài cáo, da nguyên con (4301.60)"
+        "da nguyên con, có hoặc không có đầu, đuôi hoặc bàn chân"
       ],
       "mo": "NGHIA_THUONG",
-      "cauHoi": "Da lông sống nguyên con có phải của loài động vật khác ngoài chồn vizôn, các giống cừu tại 4301.30 và cáo (mã 4301.80.00) không?",
+      "cauHoi": "Da lông sống thuộc mã 4301.80.00 có phải là da nguyên con, có hoặc không có đầu, đuôi hoặc bàn chân không?",
+      "trich": "- Của loài động vật khác, da nguyên con, có hoặc không có đầu, đuôi hoặc bàn chân",
+      "nguon": "bieu:43018000#1",
+      "vanTay": "503223670b39dc40f7304d655064117fdf0ee519b126912424cd948f403147ad"
+    },
+    {
+      "id": "hs:bieu:43018000:8102",
+      "nut": "bieu:43018000",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "LOAI_DONG_VAT_4301",
+      "daTri": true,
+      "tap": [
+        "của loài chồn vizôn (4301.10)",
+        "của các giống cừu như: Astrakhan, Broadtail, Caracul, Ba Tư và các giống cừu tương tự, cừu Ấn Độ, Trung Quốc, Mông Cổ hoặc Tây Tạng (4301.30)",
+        "của loài cáo (4301.60)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Da lông sống nguyên con thuộc mã 4301.80.00 có phải của loài động vật khác ngoài chồn vizôn, các giống cừu tại 4301.30 và cáo không?",
       "trich": "- Của loài động vật khác, da nguyên con, có hoặc không có đầu, đuôi hoặc bàn chân",
       "nguon": "bieu:43018000#1",
       "vanTay": "503223670b39dc40f7304d655064117fdf0ee519b126912424cd948f403147ad"
@@ -658,7 +784,7 @@
       "ve": 0,
       "phu": false,
       "kieu": "GIA_TRI",
-      "truc": "LOAI_DONG_VAT_VA_DANG_DA",
+      "truc": "DANG_DA_LONG_4301",
       "daTri": true,
       "tap": [
         "đầu, đuôi, bàn chân và các mẩu hoặc các mảnh cắt khác, thích hợp cho việc thuộc da lông"
@@ -678,7 +804,7 @@
       "ve": 0,
       "phu": false,
       "kieu": "GIA_TRI",
-      "truc": "LOAI_DONG_VAT_VA_DANG_DA",
+      "truc": "DANG_DA_LONG_4301",
       "daTri": true,
       "tap": [
         "đầu, đuôi, bàn chân và các mẩu hoặc các mảnh cắt khác, thích hợp cho việc thuộc da lông"

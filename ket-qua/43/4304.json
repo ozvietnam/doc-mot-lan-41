@@ -360,7 +360,7 @@
       "truc": "DANG_NGUYEN_LIEU_HAY_SAN_PHAM",
       "daTri": true,
       "tap": [
-        "da lông nhân tạo (ở dạng tấm/miếng nguyên liệu chưa làm thành sản phẩm)"
+        "da lông nhân tạo"
       ],
       "mo": "MO_TA_HUONG_DAN",
       "cauHoi": "Hàng hóa có phải là da lông nhân tạo ở dạng tấm/miếng nguyên liệu (chưa gia công thành sản phẩm) không?",
@@ -398,7 +398,7 @@
       "truc": "DANG_NGUYEN_LIEU_HAY_SAN_PHAM",
       "daTri": true,
       "tap": [
-        "da lông nhân tạo ở dạng nguyên liệu (4304.00.10)",
+        "da lông nhân tạo (4304.00.10)",
         "sản phẩm dùng cho mục đích công nghiệp (4304.00.20)"
       ],
       "mo": "NGHIA_THUONG",
@@ -733,5 +733,43 @@
       ]
     }
   ],
-  "diemMoHo": []
+  "diemMoHo": [
+    {
+      "id": "dmh:4304:pb:1",
+      "nut": "bieu:43040010",
+      "loaiMoHo": "SOAT_5_LUAT_LUAT_1_4",
+      "cauHoi": "Hàng hóa là da lông nhân tạo ở dạng tấm/miếng nguyên liệu (4304.00.10) hay đã được gia công/cắt may thành sản phẩm bằng da lông nhân tạo (4304.00.20 / 4304.00.9x)?",
+      "cachHieu": [
+        "Mã 4304.00.10 chỉ gồm da lông nhân tạo ở dạng tấm/miếng nguyên liệu chưa gia công thành sản phẩm.",
+        "Mã 4304.00.10 gồm da lông nhân tạo nói chung khi chưa thuộc sản phẩm công nghiệp 4304.00.20 hoặc túi thể thao 4304.00.91."
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:43040010#1",
+          "trich": "- Da lông nhân tạo",
+          "vanTay": "9bb3f3014761767c708c60616dba68d20ed953814364c2b18c3d2e8eb88fc0fe"
+        },
+        {
+          "idCau": "bieu:43040020#1",
+          "trich": "- Sản phẩm dùng cho mục đích công nghiệp",
+          "vanTay": "7b31c7dd1382f45c7e3457f890429162655e6d77a4ddd274b856c1b953ca0b5e"
+        },
+        {
+          "idCau": "bieu:43040099#1",
+          "trich": "- - Loại khác",
+          "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+        },
+        {
+          "idCau": "nhom:4304:ct:2#1",
+          "trich": "Nhóm này áp dụng đối với vật liệu như vậy ở dạng miếng và đối với các mặt hàng (kể cả hàng may mặc và các phụ kiện quần áo) làm từ vật liệu đó, tuân theo cùng một chất lượng như đã được đề cập tới trong Chú giải chi tiết nhóm 43.03 liên quan đến những mặt hàng tương tự bằng da lông thật.",
+          "vanTay": "a0c5ca805e10169c0f0e261c241a2fb1d720d6556a6d1d8456828e44e9a90977"
+        },
+        {
+          "idCau": "nhom:4304:ct:3#1",
+          "trich": "Nhóm này cũng áp dụng đối với đuôi nhân tạo được làm bằng cách gắn các sợi bằng lông hoặc sợi tóc trên một cái lõi bằng da thuộc hoặc dây thừng nhỏ. ",
+          "vanTay": "e5a16824c9d1fd0fff5ab3f0a2df8271dd542147b02ea9bdce16f2c7f4e97cd6"
+        }
+      ]
+    }
+  ]
 }

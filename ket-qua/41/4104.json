@@ -545,7 +545,8 @@
       "truc": "LOP_DA_CAT_XE",
       "daTri": true,
       "tap": [
-        "da cật, chưa xẻ; da váng có mặt cật (da lộn)"
+        "da cật, chưa xẻ",
+        "da váng có mặt cật (da lộn)"
       ],
       "mo": "MO_TA_HUONG_DAN",
       "cauHoi": "Da thuộc ở dạng ướt là da cật chưa xẻ hoặc da váng có mặt cật (lớp ngoài cùng/grain layer sau khi lạng xẻ) phải không?",
@@ -556,42 +557,57 @@
       "moNguonVanTay": "355d9e9e6da8aaa3f9e7d134a4d6af26f920a70f570a54fb92e4e9181369fe6b"
     },
     {
+      "loai": "DIEU_KIEN",
       "id": "hs:bieu:41041110:8101",
       "nut": "bieu:41041110",
-      "loai": "DIEU_KIEN",
       "ve": 1,
-      "phu": false,
+      "truc": "LOAI_DONG_VAT_CHI_TIET",
       "kieu": "GIA_TRI",
-      "truc": "LOAI_DONG_VAT_VA_CACH_THUOC",
-      "daTri": true,
+      "phu": false,
       "tap": [
-        "của động vật họ trâu bò, đã thuộc thực vật"
+        "của động vật họ trâu bò"
       ],
-      "mo": "MO_TA_HUONG_DAN",
-      "cauHoi": "Da cật chưa xẻ hoặc da váng có mặt cật ở dạng ướt là của động vật họ trâu bò và đã được thuộc bằng chất thuộc thực vật phải không?",
-      "trich": "- - - Của động vật họ trâu bò, đã thuộc thực vật",
+      "mo": "NGHIA_THUONG",
       "nguon": "bieu:41041110#1",
+      "trich": "Của động vật họ trâu bò, đã thuộc thực vật",
       "vanTay": "33257a1f8b741928ce6008e7ae9c4c9e1d61f572ab81a009c990e2f6f03d87f0",
-      "moNguon": "chuong:41:kq:8#1",
-      "moNguonVanTay": "a05e64d1705d71a53edaf2f67cb6cbc4e97165302de02b057488c376c197001b"
+      "cauHoi": "Da thuộc/da váng của phân nhóm 4104.11 có phải của động vật họ trâu bò không?"
     },
     {
+      "loai": "DIEU_KIEN",
+      "id": "hs:bieu:41041110:8102",
+      "nut": "bieu:41041110",
+      "ve": 1,
+      "truc": "PHUONG_PHAP_THUOC",
+      "kieu": "GIA_TRI",
+      "phu": false,
+      "tap": [
+        "đã thuộc thực vật"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "bieu:41041110#1",
+      "trich": "Của động vật họ trâu bò, đã thuộc thực vật",
+      "vanTay": "33257a1f8b741928ce6008e7ae9c4c9e1d61f572ab81a009c990e2f6f03d87f0",
+      "moNguon": "chuong:41:kq:8#1",
+      "moNguonVanTay": "a05e64d1705d71a53edaf2f67cb6cbc4e97165302de02b057488c376c197001b",
+      "cauHoi": "Da của động vật họ trâu bò ở phân nhóm 4104.11 có phải đã thuộc thực vật không?"
+    },
+    {
+      "loai": "DIEU_KIEN",
       "id": "hs:bieu:41041190:8101",
       "nut": "bieu:41041190",
-      "loai": "DIEU_KIEN",
-      "ve": 0,
-      "phu": true,
+      "ve": 1,
+      "truc": "LOAI_DONG_VAT_VA_PHUONG_PHAP_THUOC",
       "kieu": "GIA_TRI",
-      "truc": "LOAI_DONG_VAT_VA_CACH_THUOC",
-      "daTri": true,
+      "phu": true,
       "tap": [
         "của động vật họ trâu bò, đã thuộc thực vật"
       ],
       "mo": "NGHIA_THUONG",
-      "cauHoi": "Da cật chưa xẻ hoặc da váng có mặt cật ở dạng ướt có phải là loại khác ngoài da trâu bò thuộc thực vật (ví dụ: của họ ngựa, hoặc của trâu bò nhưng thuộc khoáng/crôm/hóa học) không?",
-      "trich": "- - - Của động vật họ trâu bò, đã thuộc thực vật",
       "nguon": "bieu:41041110#1",
-      "vanTay": "33257a1f8b741928ce6008e7ae9c4c9e1d61f572ab81a009c990e2f6f03d87f0"
+      "trich": "Của động vật họ trâu bò, đã thuộc thực vật",
+      "vanTay": "33257a1f8b741928ce6008e7ae9c4c9e1d61f572ab81a009c990e2f6f03d87f0",
+      "cauHoi": "Da thuộc/da váng ở phân nhóm 4104.11 có phải loại khác (không phải của động vật họ trâu bò đã thuộc thực vật) không?"
     },
     {
       "id": "hs:bieu:410419:8101",
@@ -603,7 +619,8 @@
       "truc": "LOP_DA_CAT_XE",
       "daTri": true,
       "tap": [
-        "da cật, chưa xẻ; da váng có mặt cật (da lộn)"
+        "da cật, chưa xẻ",
+        "da váng có mặt cật (da lộn)"
       ],
       "mo": "MO_TA_HUONG_DAN",
       "cauHoi": "Da thuộc ở dạng ướt có phải là loại khác ngoài da cật chưa xẻ và da váng có mặt cật (ví dụ: lớp dưới / da tách thịt sau khi lạng xẻ) không?",
@@ -623,7 +640,8 @@
       "truc": "LOP_DA_CAT_XE",
       "daTri": true,
       "tap": [
-        "da cật, chưa xẻ; da váng có mặt cật (da lộn)"
+        "da cật, chưa xẻ",
+        "da váng có mặt cật (da lộn)"
       ],
       "mo": "MO_TA_HUONG_DAN",
       "cauHoi": "Da thuộc ở dạng ướt có phải là loại khác ngoài da cật chưa xẻ và da váng có mặt cật (ví dụ: lớp dưới / da tách thịt sau khi lạng xẻ) không?",
@@ -663,7 +681,8 @@
       "truc": "LOP_DA_CAT_XE",
       "daTri": true,
       "tap": [
-        "da cật, chưa xẻ; da váng có mặt cật (da lộn)"
+        "da cật, chưa xẻ",
+        "da váng có mặt cật (da lộn)"
       ],
       "mo": "MO_TA_HUONG_DAN",
       "cauHoi": "Da ở dạng khô (mộc) là da cật chưa xẻ hoặc da váng có mặt cật (lớp ngoài cùng sau khi lạng xẻ) phải không?",
@@ -683,7 +702,8 @@
       "truc": "LOP_DA_CAT_XE",
       "daTri": true,
       "tap": [
-        "da cật, chưa xẻ; da váng có mặt cật (da lộn)"
+        "da cật, chưa xẻ",
+        "da váng có mặt cật (da lộn)"
       ],
       "mo": "MO_TA_HUONG_DAN",
       "cauHoi": "Da ở dạng khô (mộc) là da cật chưa xẻ hoặc da váng có mặt cật (lớp ngoài cùng sau khi lạng xẻ) phải không?",
@@ -703,7 +723,8 @@
       "truc": "LOP_DA_CAT_XE",
       "daTri": true,
       "tap": [
-        "da cật, chưa xẻ; da váng có mặt cật (da lộn)"
+        "da cật, chưa xẻ",
+        "da váng có mặt cật (da lộn)"
       ],
       "mo": "MO_TA_HUONG_DAN",
       "cauHoi": "Da ở dạng khô (mộc) có phải là loại khác ngoài da cật chưa xẻ và da váng có mặt cật (ví dụ: lớp dưới / da tách thịt) không?",
@@ -723,7 +744,8 @@
       "truc": "LOP_DA_CAT_XE",
       "daTri": true,
       "tap": [
-        "da cật, chưa xẻ; da váng có mặt cật (da lộn)"
+        "da cật, chưa xẻ",
+        "da váng có mặt cật (da lộn)"
       ],
       "mo": "MO_TA_HUONG_DAN",
       "cauHoi": "Da ở dạng khô (mộc) có phải là loại khác ngoài da cật chưa xẻ và da váng có mặt cật (ví dụ: lớp dưới / da tách thịt) không?",
@@ -963,8 +985,8 @@
       "cap": 6,
       "ten": "- - Da cật, chưa xẻ; da váng có mặt cật (da lộn)",
       "laLoaiKhac": false,
-      "ketQua": "ĐÚNG",
-      "lyDoChuaChot": null,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "NGHIA_THUONG",
       "lyDo": "Xác định tự động bieu:410441 theo chuỗi điều kiện có định nghĩa/hướng dẫn dẫn nguồn hoặc ngưỡng số trên đường đi và bảng đối chiếu loại trừ anh em cùng cấp.",
       "cauHoi": "Hàng hóa có phải là da thuộc hoặc da mộc (kể cả đã thuộc lại, tạo màu hoặc thấm nhũ tương dầu trước khi làm khô theo Chú giải 2(B)), không có lông, đã hoặc chưa lạng xẻ, nhưng chưa được gia công thêm không? Da thuộc hoặc da mộc có nguồn gốc từ động vật họ trâu bò (kể cả trâu) hoặc động vật họ ngựa không? Da có phải là da sống hoặc chỉ mới qua quy trình thuộc/tiền thuộc có thể lộn được thuộc nhóm 41.01 theo Chú giải 2(A) không? Da thuộc hoặc da mộc đã được gia công thêm sau khi thuộc hoặc làm mộc (nhóm 41.07) chưa? Hàng hóa có phải là da thuộc dầu (kể cả da thuộc dầu kết hợp) thuộc nhóm 41.14 không? Hàng hóa có phải là da vụn và phế liệu khác của da thuộc hoặc da mộc thuộc nhóm 41.15 không? Hàng hóa có phải là da vụn hoặc phế liệu tương tự từ da sống thuộc nhóm 05.11 không? Hàng hóa có phải là da chim hoặc các phần da chim còn lông vũ hoặc lông tơ thuộc nhóm 05.05 hoặc nhóm 67.01 không? Hàng hóa có phải là da sống còn lông đã thuộc hoặc chuội thuộc Chương 43 không? Hàng hóa có phải là miếng da thuộc đã được cắt thành các hình dạng đặc biệt thuộc Chương 42 hoặc Chương 64 không? Da thuộc ở dạng khô (da mộc / da thuộc mộc, đã được làm khô sau khi thuộc) phải không? Da ở dạng khô (mộc) là da cật chưa xẻ hoặc da váng có mặt cật (lớp ngoài cùng sau khi lạng xẻ) phải không?",
       "dieuKienIds": [
@@ -1074,8 +1096,8 @@
       "cap": 6,
       "ten": "- - Loại khác",
       "laLoaiKhac": true,
-      "ketQua": "ĐÚNG",
-      "lyDoChuaChot": null,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "NGHIA_THUONG",
       "lyDo": "Xác định tự động bieu:410449 theo chuỗi điều kiện có định nghĩa/hướng dẫn dẫn nguồn hoặc ngưỡng số trên đường đi và bảng đối chiếu loại trừ anh em cùng cấp.",
       "cauHoi": "Hàng hóa có phải là da thuộc hoặc da mộc (kể cả đã thuộc lại, tạo màu hoặc thấm nhũ tương dầu trước khi làm khô theo Chú giải 2(B)), không có lông, đã hoặc chưa lạng xẻ, nhưng chưa được gia công thêm không? Da thuộc hoặc da mộc có nguồn gốc từ động vật họ trâu bò (kể cả trâu) hoặc động vật họ ngựa không? Da có phải là da sống hoặc chỉ mới qua quy trình thuộc/tiền thuộc có thể lộn được thuộc nhóm 41.01 theo Chú giải 2(A) không? Da thuộc hoặc da mộc đã được gia công thêm sau khi thuộc hoặc làm mộc (nhóm 41.07) chưa? Hàng hóa có phải là da thuộc dầu (kể cả da thuộc dầu kết hợp) thuộc nhóm 41.14 không? Hàng hóa có phải là da vụn và phế liệu khác của da thuộc hoặc da mộc thuộc nhóm 41.15 không? Hàng hóa có phải là da vụn hoặc phế liệu tương tự từ da sống thuộc nhóm 05.11 không? Hàng hóa có phải là da chim hoặc các phần da chim còn lông vũ hoặc lông tơ thuộc nhóm 05.05 hoặc nhóm 67.01 không? Hàng hóa có phải là da sống còn lông đã thuộc hoặc chuội thuộc Chương 43 không? Hàng hóa có phải là miếng da thuộc đã được cắt thành các hình dạng đặc biệt thuộc Chương 42 hoặc Chương 64 không? Da thuộc ở dạng khô (da mộc / da thuộc mộc, đã được làm khô sau khi thuộc) phải không? Da ở dạng khô (mộc) có phải là loại khác ngoài da cật chưa xẻ và da váng có mặt cật (ví dụ: lớp dưới / da tách thịt) không?",
       "dieuKienIds": [
@@ -1535,8 +1557,8 @@
       "cap": 8,
       "ten": "- - Da cật, chưa xẻ; da váng có mặt cật (da lộn)",
       "laLoaiKhac": false,
-      "ketQua": "ĐÚNG",
-      "lyDoChuaChot": null,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "NGHIA_THUONG",
       "lyDo": "Xác định tự động bieu:41044100 theo chuỗi điều kiện có định nghĩa/hướng dẫn dẫn nguồn hoặc ngưỡng số trên đường đi và bảng đối chiếu loại trừ anh em cùng cấp.",
       "cauHoi": "Hàng hóa có phải là da thuộc hoặc da mộc (kể cả đã thuộc lại, tạo màu hoặc thấm nhũ tương dầu trước khi làm khô theo Chú giải 2(B)), không có lông, đã hoặc chưa lạng xẻ, nhưng chưa được gia công thêm không? Da thuộc hoặc da mộc có nguồn gốc từ động vật họ trâu bò (kể cả trâu) hoặc động vật họ ngựa không? Da có phải là da sống hoặc chỉ mới qua quy trình thuộc/tiền thuộc có thể lộn được thuộc nhóm 41.01 theo Chú giải 2(A) không? Da thuộc hoặc da mộc đã được gia công thêm sau khi thuộc hoặc làm mộc (nhóm 41.07) chưa? Hàng hóa có phải là da thuộc dầu (kể cả da thuộc dầu kết hợp) thuộc nhóm 41.14 không? Hàng hóa có phải là da vụn và phế liệu khác của da thuộc hoặc da mộc thuộc nhóm 41.15 không? Hàng hóa có phải là da vụn hoặc phế liệu tương tự từ da sống thuộc nhóm 05.11 không? Hàng hóa có phải là da chim hoặc các phần da chim còn lông vũ hoặc lông tơ thuộc nhóm 05.05 hoặc nhóm 67.01 không? Hàng hóa có phải là da sống còn lông đã thuộc hoặc chuội thuộc Chương 43 không? Hàng hóa có phải là miếng da thuộc đã được cắt thành các hình dạng đặc biệt thuộc Chương 42 hoặc Chương 64 không? Da thuộc ở dạng khô (da mộc / da thuộc mộc, đã được làm khô sau khi thuộc) phải không? Da ở dạng khô (mộc) là da cật chưa xẻ hoặc da váng có mặt cật (lớp ngoài cùng sau khi lạng xẻ) phải không? Da ở dạng khô (mộc) là da cật chưa xẻ hoặc da váng có mặt cật (lớp ngoài cùng sau khi lạng xẻ) phải không?",
       "dieuKienIds": [
@@ -1647,8 +1669,8 @@
       "cap": 8,
       "ten": "- - Loại khác",
       "laLoaiKhac": true,
-      "ketQua": "ĐÚNG",
-      "lyDoChuaChot": null,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "NGHIA_THUONG",
       "lyDo": "Xác định tự động bieu:41044900 theo chuỗi điều kiện có định nghĩa/hướng dẫn dẫn nguồn hoặc ngưỡng số trên đường đi và bảng đối chiếu loại trừ anh em cùng cấp.",
       "cauHoi": "Hàng hóa có phải là da thuộc hoặc da mộc (kể cả đã thuộc lại, tạo màu hoặc thấm nhũ tương dầu trước khi làm khô theo Chú giải 2(B)), không có lông, đã hoặc chưa lạng xẻ, nhưng chưa được gia công thêm không? Da thuộc hoặc da mộc có nguồn gốc từ động vật họ trâu bò (kể cả trâu) hoặc động vật họ ngựa không? Da có phải là da sống hoặc chỉ mới qua quy trình thuộc/tiền thuộc có thể lộn được thuộc nhóm 41.01 theo Chú giải 2(A) không? Da thuộc hoặc da mộc đã được gia công thêm sau khi thuộc hoặc làm mộc (nhóm 41.07) chưa? Hàng hóa có phải là da thuộc dầu (kể cả da thuộc dầu kết hợp) thuộc nhóm 41.14 không? Hàng hóa có phải là da vụn và phế liệu khác của da thuộc hoặc da mộc thuộc nhóm 41.15 không? Hàng hóa có phải là da vụn hoặc phế liệu tương tự từ da sống thuộc nhóm 05.11 không? Hàng hóa có phải là da chim hoặc các phần da chim còn lông vũ hoặc lông tơ thuộc nhóm 05.05 hoặc nhóm 67.01 không? Hàng hóa có phải là da sống còn lông đã thuộc hoặc chuội thuộc Chương 43 không? Hàng hóa có phải là miếng da thuộc đã được cắt thành các hình dạng đặc biệt thuộc Chương 42 hoặc Chương 64 không? Da thuộc ở dạng khô (da mộc / da thuộc mộc, đã được làm khô sau khi thuộc) phải không? Da ở dạng khô (mộc) có phải là loại khác ngoài da cật chưa xẻ và da váng có mặt cật (ví dụ: lớp dưới / da tách thịt) không? Da ở dạng khô (mộc) có phải là loại khác ngoài da cật chưa xẻ và da váng có mặt cật (ví dụ: lớp dưới / da tách thịt) không?",
       "dieuKienIds": [

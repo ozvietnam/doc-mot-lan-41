@@ -411,13 +411,11 @@
         "tranh vẽ, tranh phác họa và tranh bột màu (9701.21)",
         "tranh khảm (9701.22)"
       ],
-      "mo": "MO_TA_HUONG_DAN",
+      "mo": "NGHIA_THUONG",
       "cauHoi": "Tác phẩm có tuổi trên 100 năm là các tác phẩm ghép nghệ thuật hoặc phù điêu trang trí tương tự (không phải tranh vẽ, tranh phác họa, tranh bột màu thuộc 9701.21 và không phải tranh khảm thuộc 9701.22) phải không?",
       "trich": "- - Tranh vẽ, tranh phác họa và tranh bột màu",
       "nguon": "bieu:970121#1",
-      "vanTay": "3544331edeba4f104522635d29860353da346d1697de58510b0b09ee0f878cf5",
-      "moNguon": "nhom:9701:ct:11#1",
-      "moNguonVanTay": "a68b69854007f2e2b05e184202e92cb70c7b6ca086e54664eb4253da05d4f5f0"
+      "vanTay": "3544331edeba4f104522635d29860353da346d1697de58510b0b09ee0f878cf5"
     },
     {
       "id": "hs:bieu:97012900:8101",
@@ -432,13 +430,11 @@
         "tranh vẽ, tranh phác họa và tranh bột màu (9701.21)",
         "tranh khảm (9701.22)"
       ],
-      "mo": "MO_TA_HUONG_DAN",
+      "mo": "NGHIA_THUONG",
       "cauHoi": "Tác phẩm có tuổi trên 100 năm là tác phẩm ghép nghệ thuật hoặc phù điêu trang trí tương tự thuộc mã 9701.29.00 phải không?",
       "trich": "- - Tranh vẽ, tranh phác họa và tranh bột màu",
       "nguon": "bieu:970121#1",
-      "vanTay": "3544331edeba4f104522635d29860353da346d1697de58510b0b09ee0f878cf5",
-      "moNguon": "nhom:9701:ct:11#1",
-      "moNguonVanTay": "a68b69854007f2e2b05e184202e92cb70c7b6ca086e54664eb4253da05d4f5f0"
+      "vanTay": "3544331edeba4f104522635d29860353da346d1697de58510b0b09ee0f878cf5"
     },
     {
       "id": "hs:bieu:97019:8101",
@@ -547,13 +543,11 @@
         "tranh vẽ, tranh phác họa và tranh bột màu (9701.91)",
         "tranh khảm (9701.92)"
       ],
-      "mo": "MO_TA_HUONG_DAN",
+      "mo": "NGHIA_THUONG",
       "cauHoi": "Tác phẩm có tuổi không quá 100 năm là các tác phẩm ghép nghệ thuật hoặc phù điêu trang trí tương tự (không phải tranh vẽ, tranh phác họa, tranh bột màu thuộc 9701.91 và không phải tranh khảm thuộc 9701.92) phải không?",
       "trich": "- - Tranh vẽ, tranh phác họa và tranh bột màu",
       "nguon": "bieu:970191#1",
-      "vanTay": "3544331edeba4f104522635d29860353da346d1697de58510b0b09ee0f878cf5",
-      "moNguon": "nhom:9701:ct:11#1",
-      "moNguonVanTay": "a68b69854007f2e2b05e184202e92cb70c7b6ca086e54664eb4253da05d4f5f0"
+      "vanTay": "3544331edeba4f104522635d29860353da346d1697de58510b0b09ee0f878cf5"
     },
     {
       "id": "hs:bieu:97019900:8101",
@@ -568,13 +562,11 @@
         "tranh vẽ, tranh phác họa và tranh bột màu (9701.91)",
         "tranh khảm (9701.92)"
       ],
-      "mo": "MO_TA_HUONG_DAN",
+      "mo": "NGHIA_THUONG",
       "cauHoi": "Tác phẩm có tuổi không quá 100 năm là tác phẩm ghép nghệ thuật hoặc phù điêu trang trí tương tự thuộc mã 9701.99.00 phải không?",
       "trich": "- - Tranh vẽ, tranh phác họa và tranh bột màu",
       "nguon": "bieu:970191#1",
-      "vanTay": "3544331edeba4f104522635d29860353da346d1697de58510b0b09ee0f878cf5",
-      "moNguon": "nhom:9701:ct:11#1",
-      "moNguonVanTay": "a68b69854007f2e2b05e184202e92cb70c7b6ca086e54664eb4253da05d4f5f0"
+      "vanTay": "3544331edeba4f104522635d29860353da346d1697de58510b0b09ee0f878cf5"
     }
   ],
   "ma6": [

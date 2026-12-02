@@ -793,13 +793,11 @@
       "tap": [
         "mặt ngoài bằng sợi lưu hóa"
       ],
-      "mo": "MO_TA_HUONG_DAN",
+      "mo": "NGHIA_THUONG",
       "cauHoi": "Túi, cặp đeo vai cho học sinh có mặt ngoài bằng sợi lưu hóa không?",
       "trich": "- - - - Mặt ngoài bằng sợi lưu hóa(SEN)",
       "nguon": "bieu:42021211#1",
-      "vanTay": "eff7e71bb18a879c35fe1fbf67899240d660d8fb1618f8f7880f662d718d5ad5",
-      "moNguon": "sen:42021211:1#1",
-      "moNguonVanTay": "bdcf3424e779570d20f9b6228148fd9d3401c6e471871f6deab34be735787342"
+      "vanTay": "eff7e71bb18a879c35fe1fbf67899240d660d8fb1618f8f7880f662d718d5ad5"
     },
     {
       "id": "hs:bieu:42021219:8101",
@@ -813,13 +811,11 @@
       "tap": [
         "mặt ngoài bằng sợi lưu hóa"
       ],
-      "mo": "MO_TA_HUONG_DAN",
+      "mo": "NGHIA_THUONG",
       "cauHoi": "Túi, cặp đeo vai cho học sinh thuộc phân nhóm 4202.12 có mặt ngoài bằng plastic hoặc vật liệu dệt khác ngoài sợi lưu hóa không?",
       "trich": "- - - - Mặt ngoài bằng sợi lưu hóa(SEN)",
       "nguon": "bieu:42021211#1",
-      "vanTay": "eff7e71bb18a879c35fe1fbf67899240d660d8fb1618f8f7880f662d718d5ad5",
-      "moNguon": "sen:42021219:1#1",
-      "moNguonVanTay": "bdcf3424e779570d20f9b6228148fd9d3401c6e471871f6deab34be735787342"
+      "vanTay": "eff7e71bb18a879c35fe1fbf67899240d660d8fb1618f8f7880f662d718d5ad5"
     },
     {
       "id": "hs:bieu:4202129:8101",
@@ -1364,10 +1360,28 @@
       "truc": "LOAI_DO_CHUA_CHI_TIET",
       "daTri": true,
       "tap": [
-        "túi đựng đồ vệ sinh cá nhân, bằng tấm plastic"
+        "túi đựng đồ vệ sinh cá nhân"
       ],
       "mo": "NGHIA_THUONG",
-      "cauHoi": "Đồ chứa thuộc phân nhóm 4202.92 có phải là túi đựng đồ vệ sinh cá nhân bằng tấm plastic không?",
+      "cauHoi": "Đồ chứa thuộc phân nhóm 4202.92 có phải là túi đựng đồ vệ sinh cá nhân không?",
+      "trich": "- - - Túi đựng đồ vệ sinh cá nhân, bằng tấm plastic",
+      "nguon": "bieu:42029210#1",
+      "vanTay": "23f6b70c854fc002ebc3dfad8cee53e6e353736e8022af7c22f6030b2e24ede4"
+    },
+    {
+      "id": "hs:bieu:42029210:8102",
+      "nut": "bieu:42029210",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "CHAT_LIEU_MAT_NGOAI_CHI_TIET",
+      "daTri": true,
+      "tap": [
+        "bằng tấm plastic"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Túi đựng đồ vệ sinh cá nhân thuộc phân nhóm 4202.92 có mặt ngoài bằng tấm plastic không?",
       "trich": "- - - Túi đựng đồ vệ sinh cá nhân, bằng tấm plastic",
       "nguon": "bieu:42029210#1",
       "vanTay": "23f6b70c854fc002ebc3dfad8cee53e6e353736e8022af7c22f6030b2e24ede4"
@@ -3844,6 +3858,38 @@
           "idCau": "bieu:420211#1",
           "trich": "- - Mặt ngoài bằng da thuộc hoặc da thuộc tổng hợp:",
           "vanTay": "24604bb4e41bb861b0b73ab796e7ad2e558646e9265f97eaccaaaf074f79737f"
+        }
+      ]
+    },
+    {
+      "id": "dmh:4202:pb:2",
+      "nut": "bieu:42021211",
+      "loaiMoHo": "SOAT_5_LUAT_LUAT_1_4",
+      "cauHoi": "Sản phẩm thuộc phân nhóm 4202.12 có phải là túi, cặp đeo vai cho học sinh (4202.12.11 / 4202.12.19) không, và mặt ngoài bằng sợi lưu hóa hay bằng plastic/vật liệu dệt?",
+      "cachHieu": [
+        "Cặp học sinh và túi đựng sách đi học được xác định theo hình dáng, kết cấu quai đeo vai và mục đích thiết kế cho học sinh.",
+        "Mọi loại túi/cặp đeo vai dùng để đựng sách vở học tập theo nghĩa thông thường."
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:4202121#1",
+          "trich": "- - - Túi, cặp đeo vai cho học sinh:",
+          "vanTay": "08e0b53b6308ef0bfe1e82451f66807f7be6fe4ba9d323b38ac2184d4423f80b"
+        },
+        {
+          "idCau": "bieu:42021211#1",
+          "trich": "- - - - Mặt ngoài bằng sợi lưu hóa(SEN)",
+          "vanTay": "eff7e71bb18a879c35fe1fbf67899240d660d8fb1618f8f7880f662d718d5ad5"
+        },
+        {
+          "idCau": "bieu:42021219#1",
+          "trich": "- - - - Loại khác (SEN)",
+          "vanTay": "c74f19ed65aa4ff569c1040b1da5a77f4e9c165957c22e47c84d521bcb8024e6"
+        },
+        {
+          "idCau": "sen:42021211:1#1",
+          "trich": "4202.12.11 4202.12.19\nTÚI, CẶP ĐEO VAI CHO HỌC SINH\nĐây là loại túi đeo vai (kể cả ba lô) được thiết kế đặc biệt cho học sinh tiểu học mang sách vở đến trường.\n(Nguồn: Cam-pu-chia)",
+          "vanTay": "bdcf3424e779570d20f9b6228148fd9d3401c6e471871f6deab34be735787342"
         }
       ]
     }

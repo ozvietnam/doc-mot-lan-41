@@ -426,13 +426,11 @@
       "tap": [
         "tiêu bản người và các bộ phận của chúng"
       ],
-      "mo": "MO_TA_HUONG_DAN",
+      "mo": "NGHIA_THUONG",
       "cauHoi": "Vật phẩm sưu tập là tiêu bản người và các bộ phận của chúng phải không?",
       "trich": "- - Tiêu bản người và các bộ phận của chúng",
       "nguon": "bieu:970521#1",
-      "vanTay": "773515683d3333234a7f83bcfaa28523262abc00e7197f126ada52d80844bd16",
-      "moNguon": "nhom:9705:ct:15#1",
-      "moNguonVanTay": "809efe6adfc251630113951649af09c9af1b1f612c646bf77cede53ef01fe145"
+      "vanTay": "773515683d3333234a7f83bcfaa28523262abc00e7197f126ada52d80844bd16"
     },
     {
       "id": "hs:bieu:97052100:8101",
@@ -446,13 +444,11 @@
       "tap": [
         "tiêu bản người và các bộ phận của chúng"
       ],
-      "mo": "MO_TA_HUONG_DAN",
+      "mo": "NGHIA_THUONG",
       "cauHoi": "Vật phẩm sưu tập là tiêu bản người và các bộ phận của chúng thuộc mã 9705.21.00 phải không?",
       "trich": "- - Tiêu bản người và các bộ phận của chúng",
       "nguon": "bieu:97052100#1",
-      "vanTay": "773515683d3333234a7f83bcfaa28523262abc00e7197f126ada52d80844bd16",
-      "moNguon": "nhom:9705:ct:15#1",
-      "moNguonVanTay": "809efe6adfc251630113951649af09c9af1b1f612c646bf77cede53ef01fe145"
+      "vanTay": "773515683d3333234a7f83bcfaa28523262abc00e7197f126ada52d80844bd16"
     },
     {
       "id": "hs:bieu:970522:8101",
@@ -466,13 +462,11 @@
       "tap": [
         "các loài đã tuyệt chủng hoặc có nguy cơ tuyệt chủng và các bộ phận của chúng"
       ],
-      "mo": "MO_TA_HUONG_DAN",
+      "mo": "NGHIA_THUONG",
       "cauHoi": "Vật phẩm sưu tập là mẫu vật của các loài đã tuyệt chủng hoặc có nguy cơ tuyệt chủng và các bộ phận của chúng phải không?",
       "trich": "- - Các loài đã tuyệt chủng hoặc có nguy cơ tuyệt chủng và các bộ phận của chúng",
       "nguon": "bieu:970522#1",
-      "vanTay": "56ae8cf93f2ee114932b785c373ee6474da4e6f912c3ff79057b0c86ad33b06e",
-      "moNguon": "nhom:9705:ct:18#1",
-      "moNguonVanTay": "59e9918508e63638d6e9e620e115954fe8f8df82636d3ccb888342cc6b26bddb"
+      "vanTay": "56ae8cf93f2ee114932b785c373ee6474da4e6f912c3ff79057b0c86ad33b06e"
     },
     {
       "id": "hs:bieu:97052200:8101",
@@ -486,13 +480,11 @@
       "tap": [
         "các loài đã tuyệt chủng hoặc có nguy cơ tuyệt chủng và các bộ phận của chúng"
       ],
-      "mo": "MO_TA_HUONG_DAN",
+      "mo": "NGHIA_THUONG",
       "cauHoi": "Vật phẩm sưu tập là mẫu vật của các loài đã tuyệt chủng hoặc có nguy cơ tuyệt chủng và các bộ phận của chúng thuộc mã 9705.22.00 phải không?",
       "trich": "- - Các loài đã tuyệt chủng hoặc có nguy cơ tuyệt chủng và các bộ phận của chúng",
       "nguon": "bieu:97052200#1",
-      "vanTay": "56ae8cf93f2ee114932b785c373ee6474da4e6f912c3ff79057b0c86ad33b06e",
-      "moNguon": "nhom:9705:ct:18#1",
-      "moNguonVanTay": "59e9918508e63638d6e9e620e115954fe8f8df82636d3ccb888342cc6b26bddb"
+      "vanTay": "56ae8cf93f2ee114932b785c373ee6474da4e6f912c3ff79057b0c86ad33b06e"
     },
     {
       "id": "hs:bieu:970529:8101",
@@ -507,13 +499,11 @@
         "tiêu bản người và các bộ phận của chúng (9705.21)",
         "các loài đã tuyệt chủng hoặc có nguy cơ tuyệt chủng và các bộ phận của chúng (9705.22)"
       ],
-      "mo": "MO_TA_HUONG_DAN",
+      "mo": "NGHIA_THUONG",
       "cauHoi": "Vật phẩm sưu tập động vật, thực vật, khoáng vật, giải phẫu học hoặc cổ sinh vật học là loại khác ngoài tiêu bản người (9705.21) và ngoài các loài đã tuyệt chủng hoặc có nguy cơ tuyệt chủng (9705.22) phải không?",
       "trich": "- - Tiêu bản người và các bộ phận của chúng",
       "nguon": "bieu:970521#1",
-      "vanTay": "773515683d3333234a7f83bcfaa28523262abc00e7197f126ada52d80844bd16",
-      "moNguon": "nhom:9705:ct:11#1",
-      "moNguonVanTay": "dd287cd45c9f2af9f5b982e7e2e16c90f44b49f267049a77be080019e4e58f6d"
+      "vanTay": "773515683d3333234a7f83bcfaa28523262abc00e7197f126ada52d80844bd16"
     },
     {
       "id": "hs:bieu:97052900:8101",
@@ -528,13 +518,11 @@
         "tiêu bản người và các bộ phận của chúng (9705.21)",
         "các loài đã tuyệt chủng hoặc có nguy cơ tuyệt chủng và các bộ phận của chúng (9705.22)"
       ],
-      "mo": "MO_TA_HUONG_DAN",
+      "mo": "NGHIA_THUONG",
       "cauHoi": "Vật phẩm sưu tập động vật, thực vật, khoáng vật, giải phẫu học hoặc cổ sinh vật học là loại khác thuộc mã 9705.29.00 phải không?",
       "trich": "- - Tiêu bản người và các bộ phận của chúng",
       "nguon": "bieu:970521#1",
-      "vanTay": "773515683d3333234a7f83bcfaa28523262abc00e7197f126ada52d80844bd16",
-      "moNguon": "nhom:9705:ct:11#1",
-      "moNguonVanTay": "dd287cd45c9f2af9f5b982e7e2e16c90f44b49f267049a77be080019e4e58f6d"
+      "vanTay": "773515683d3333234a7f83bcfaa28523262abc00e7197f126ada52d80844bd16"
     },
     {
       "id": "hs:bieu:97053:8101",
@@ -1525,6 +1513,53 @@
           "idCau": "nhom:9705:ct:29#1",
           "trich": "Các đồ vật được sản xuất cho mục đích thương mại để ghi nhớ, để kỷ niệm hoặc minh họa một sự kiện hoặc một vấn đề nào khác, dù chúng được hay không được sản xuất với số lượng hạn chế hoặc không lưu hành rộng rãi, đều không được xếp vào nhóm này, như là các bộ sưu tập và vật mẫu về lịch sử hoặc tiền cổ trừ phi bản thân các đồ vật này sau này thu hút sự hấp dẫn nhờ tuổi và độ hiếm hoi của chúng.",
           "vanTay": "45117f41020067cc90b50faf020aa682d9a1664986a970b78d20717b2ad99353"
+        }
+      ]
+    },
+    {
+      "id": "dmh:9705:pb:1",
+      "nut": "bieu:970529",
+      "loaiMoHo": "SOAT_5_LUAT_LUAT_1_4",
+      "cauHoi": "Bộ sưu tập và vật mẫu thuộc phân nhóm 9705.2x là các mẫu về người (9705.21), các loài tuyệt chủng hoặc có nguy cơ tuyệt chủng và các phần của chúng (9705.22) hay loại khác về động vật học, thực vật học, khoáng vật học, giải phẫu hoặc cổ sinh vật học (9705.29)?",
+      "cachHieu": [
+        "Phân loại theo danh mục sinh học/khoa học chính thức của mẫu vật và danh sách loài tuyệt chủng hoặc có nguy cơ tuyệt chủng.",
+        "Phân loại theo nguồn gốc tự nhiên và mục đích trưng bày/nghiên cứu của bộ sưu tập."
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:970510#1",
+          "trich": "- Bộ sưu tập và các vật phẩm sưu tập chủng loại khảo cổ, dân tộc học hoặc sử học",
+          "vanTay": "56db1349afe91e902b06578b316561baaa0cd470ec0bac096b65890e8f11200b"
+        },
+        {
+          "idCau": "bieu:970521#1",
+          "trich": "- - Tiêu bản người và các bộ phận của chúng",
+          "vanTay": "773515683d3333234a7f83bcfaa28523262abc00e7197f126ada52d80844bd16"
+        },
+        {
+          "idCau": "bieu:970522#1",
+          "trich": "- - Các loài đã tuyệt chủng hoặc có nguy cơ tuyệt chủng và các bộ phận của chúng",
+          "vanTay": "56ae8cf93f2ee114932b785c373ee6474da4e6f912c3ff79057b0c86ad33b06e"
+        },
+        {
+          "idCau": "bieu:970529#1",
+          "trich": "- - Loại khác",
+          "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+        },
+        {
+          "idCau": "nhom:9705:ct:11#1",
+          "trich": "(1) Động vật chết thuộc bất kỳ loài nào được bảo quản khô hay trong dung dịch; ",
+          "vanTay": "dd287cd45c9f2af9f5b982e7e2e16c90f44b49f267049a77be080019e4e58f6d"
+        },
+        {
+          "idCau": "nhom:9705:ct:15#1",
+          "trich": "(5) Các mẫu vật khoa xương (bộ xương, sọ, xương).",
+          "vanTay": "809efe6adfc251630113951649af09c9af1b1f612c646bf77cede53ef01fe145"
+        },
+        {
+          "idCau": "nhom:9705:ct:18#1",
+          "trich": "Những vật phẩm như vậy bao gồm nhưng không giới hạn ở hóa thạch của khủng long, thực vật và động vật đã tuyệt chủng.",
+          "vanTay": "59e9918508e63638d6e9e620e115954fe8f8df82636d3ccb888342cc6b26bddb"
         }
       ]
     }

@@ -514,7 +514,7 @@
       "truc": "CONG_DUNG_VAT_PHAM_DA_LONG",
       "daTri": true,
       "tap": [
-        "sản phẩm dùng cho mục đích công nghiệp (ví dụ đầu đánh bóng, bọc ngoài cho con lăn sơn hoặc trang trí)"
+        "sản phẩm dùng cho mục đích công nghiệp"
       ],
       "mo": "MO_TA_HUONG_DAN",
       "cauHoi": "Vật phẩm bằng da lông thuộc phân nhóm 4303.90 có phải là sản phẩm dùng cho mục đích công nghiệp không?",
@@ -536,13 +536,11 @@
       "tap": [
         "sản phẩm dùng cho mục đích công nghiệp (4303.90.20)"
       ],
-      "mo": "MO_TA_HUONG_DAN",
+      "mo": "NGHIA_THUONG",
       "cauHoi": "Vật phẩm bằng da lông thuộc phân nhóm 4303.90 có phải loại khác ngoài sản phẩm dùng cho mục đích công nghiệp không?",
       "trich": "- - Sản phẩm dùng cho mục đích công nghiệp",
       "nguon": "bieu:43039020#1",
-      "vanTay": "6f3c3a0588c7c89d11ba8c473e3787ca5dfc21ba14b09feff409544a4e3dc179",
-      "moNguon": "nhom:4303:ct:7#2",
-      "moNguonVanTay": "1ba823018c023b12bb41ed6b7d8a60441b85f52fe879a1ddf7bb301ee39ba1b7"
+      "vanTay": "6f3c3a0588c7c89d11ba8c473e3787ca5dfc21ba14b09feff409544a4e3dc179"
     }
   ],
   "ma6": [

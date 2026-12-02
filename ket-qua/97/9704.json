@@ -306,7 +306,7 @@
       "ten": "Tem bưu chính hoặc tem thuế, dấu in cước thay tem bưu chính, phong bì có tem đóng dấu ngày phát hành đầu tiên, các ấn phẩm bưu chính (ấn phẩm có in sẵn tem), và các ấn phẩm tương tự, đã hoặc chưa sử dụng, trừ loại thuộc nhóm 49.07",
       "laLoaiKhac": false,
       "ketQua": "CHƯA ĐỦ DỮ KIỆN",
-      "lyDoChuaChot": "DIEM_MO_HO",
+      "lyDoChuaChot": "NGHIA_THUONG",
       "lyDo": "Chưa tự chốt bieu:970400 (DIEM_MO_HO): cần xác minh dữ kiện hàng hóa theo các điều kiện trên đường đi và phân biệt với các nhánh anh em.",
       "cauHoi": "Hàng hóa có phải là tem bưu chính hoặc tem thuế, dấu in cước thay tem bưu chính, phong bì có tem đóng dấu ngày phát hành đầu tiên, các ấn phẩm bưu chính (ấn phẩm có in sẵn tem) và các ấn phẩm tương tự, đã hoặc chưa sử dụng không? Hàng hóa có phải là tem bưu chính, tem thuế, ấn phẩm bưu chính chưa sử dụng hiện đang lưu hành/mới phát hành có giá trị mệnh giá thuộc nhóm 49.07, phong bì kỷ niệm không dán tem (48.17/Chương 49) hoặc tem tiết kiệm/khuyến mãi thương mại (49.11) không? Hàng hóa có phải là tem bưu chính hoặc tem thuế chưa sử dụng, bưu thiếp đã đóng sẵn tem hoặc loại tương tự thuộc nhóm 49.07 không? Hàng hóa có phải là phông sân khấu, phông trường quay hoặc loại tương tự bằng vải canvas đã sơn vẽ thuộc nhóm 59.07 (không đủ điều kiện vào nhóm 97.06) không? Hàng hóa có phải là ngọc trai tự nhiên hoặc nuôi cấy, hoặc đá quý, đá bán quý thuộc các nhóm từ 71.01 đến 71.03 không? Hàng hóa có phải là tem bưu chính, tem thuế, dấu in cước, phong bì ngày phát hành đầu tiên, ấn phẩm bưu chính in sẵn tem và ấn phẩm tương tự (trừ loại thuộc nhóm 49.07) thuộc phân nhóm 9704.00 không?",
       "dieuKienIds": [
@@ -371,7 +371,7 @@
       "ten": "Tem bưu chính hoặc tem thuế, dấu in cước thay tem bưu chính, phong bì có tem đóng dấu ngày phát hành đầu tiên, các ấn phẩm bưu chính (ấn phẩm có in sẵn tem), và các ấn phẩm tương tự, đã hoặc chưa sử dụng, trừ loại thuộc nhóm 49.07",
       "laLoaiKhac": false,
       "ketQua": "CHƯA ĐỦ DỮ KIỆN",
-      "lyDoChuaChot": "DIEM_MO_HO",
+      "lyDoChuaChot": "NGHIA_THUONG",
       "lyDo": "Chưa tự chốt bieu:97040000 (DIEM_MO_HO): cần xác minh dữ kiện hàng hóa theo các điều kiện trên đường đi và phân biệt với các nhánh anh em.",
       "cauHoi": "Hàng hóa có phải là tem bưu chính hoặc tem thuế, dấu in cước thay tem bưu chính, phong bì có tem đóng dấu ngày phát hành đầu tiên, các ấn phẩm bưu chính (ấn phẩm có in sẵn tem) và các ấn phẩm tương tự, đã hoặc chưa sử dụng không? Hàng hóa có phải là tem bưu chính, tem thuế, ấn phẩm bưu chính chưa sử dụng hiện đang lưu hành/mới phát hành có giá trị mệnh giá thuộc nhóm 49.07, phong bì kỷ niệm không dán tem (48.17/Chương 49) hoặc tem tiết kiệm/khuyến mãi thương mại (49.11) không? Hàng hóa có phải là tem bưu chính hoặc tem thuế chưa sử dụng, bưu thiếp đã đóng sẵn tem hoặc loại tương tự thuộc nhóm 49.07 không? Hàng hóa có phải là phông sân khấu, phông trường quay hoặc loại tương tự bằng vải canvas đã sơn vẽ thuộc nhóm 59.07 (không đủ điều kiện vào nhóm 97.06) không? Hàng hóa có phải là ngọc trai tự nhiên hoặc nuôi cấy, hoặc đá quý, đá bán quý thuộc các nhóm từ 71.01 đến 71.03 không? Hàng hóa có phải là tem bưu chính, tem thuế, dấu in cước, phong bì ngày phát hành đầu tiên, ấn phẩm bưu chính in sẵn tem và ấn phẩm tương tự (trừ loại thuộc nhóm 49.07) thuộc phân nhóm 9704.00 không? Hàng hóa có phải là tem bưu chính, tem thuế, dấu in cước, phong bì ngày phát hành đầu tiên, ấn phẩm bưu chính in sẵn tem và ấn phẩm tương tự (trừ loại thuộc nhóm 49.07) thuộc mã 9704.00.00 không?",
       "dieuKienIds": [

@@ -706,15 +706,13 @@
       "truc": "DANG_NGUYEN_CON_HAY_TUNG_PHAN",
       "daTri": true,
       "tap": [
-        "loại khác ngoài da nguyên con, kể cả nửa con (từng phần như lườn, vai, mông, khuỷu, bụng, dải, tấm)"
+        "loại khác, kể cả nửa con"
       ],
-      "mo": "MO_TA_HUONG_DAN",
+      "mo": "NGHIA_THUONG",
       "cauHoi": "Da thuộc hoặc da giấy có ở dạng từng phần (kể cả nửa con, lườn, vai, mông, khuỷu, bụng, dải...) không phải da nguyên con không?",
       "trich": "- Loại khác, kể cả nửa con:",
       "nguon": "bieu:41079#1",
-      "vanTay": "cab6b698b4e59aa27d0d0034fbb04c0cbc271dc8e0796eeebb0be95e43e6a93a",
-      "moNguon": "chuong:41:kq:18#1",
-      "moNguonVanTay": "ae2f6bbfaa0e0ff38a4bb2a36ee9f3858b5f5522be84c1613e880d17989b2ca5"
+      "vanTay": "cab6b698b4e59aa27d0d0034fbb04c0cbc271dc8e0796eeebb0be95e43e6a93a"
     },
     {
       "id": "hs:bieu:41079:8102",
@@ -904,7 +902,7 @@
       "ten": "- - Da cật, chưa xẻ",
       "laLoaiKhac": false,
       "ketQua": "CHƯA ĐỦ DỮ KIỆN",
-      "lyDoChuaChot": "NGHIA_THUONG",
+      "lyDoChuaChot": "DIEM_MO_HO",
       "lyDo": "Chưa tự chốt bieu:410711 (NGHIA_THUONG): cần xác minh dữ kiện hàng hóa theo các điều kiện trên đường đi và phân biệt với các nhánh anh em.",
       "cauHoi": "Hàng hóa có phải là da thuộc đã được gia công thêm sau khi thuộc hoặc làm mộc (hoặc da giấy), không có lông, đã hoặc chưa xẻ không? Da thuộc hoặc da giấy có nguồn gốc từ động vật họ trâu bò (kể cả trâu) hoặc động vật họ ngựa không? Hàng hóa có phải là da thuộc nhóm 41.14 (da thuộc dầu, da láng, da láng bằng màng mỏng được tạo trước, da nhũ kim loại) không? Hàng hóa có phải là da sống chưa làm thành da giấy (41.01) hoặc da thuộc/da mộc chưa được gia công thêm (41.04) không? Hàng hóa có phải là da vụn và phế liệu khác từ da thuộc không phù hợp dùng cho sản xuất hàng da thuộc nhóm 41.15 không? Hàng hóa có phải là da vụn hoặc phế liệu tương tự từ da sống thuộc nhóm 05.11 không? Hàng hóa có phải là da chim hoặc các phần da chim còn lông vũ hoặc lông tơ thuộc nhóm 05.05 hoặc nhóm 67.01 không? Hàng hóa có phải là da sống còn lông đã thuộc hoặc chuội thuộc Chương 43 không? Hàng hóa có phải là miếng da thuộc đã được cắt thành các hình dạng đặc biệt thuộc Chương 42 hoặc Chương 64 không? Da thuộc hoặc da giấy ở dạng da nguyên con phải không? Da nguyên con là da cật chưa lạng xẻ phải không?",
       "dieuKienIds": [
@@ -1020,7 +1018,7 @@
       "ten": "- - Da váng có mặt cật (da lộn)",
       "laLoaiKhac": false,
       "ketQua": "CHƯA ĐỦ DỮ KIỆN",
-      "lyDoChuaChot": "NGHIA_THUONG",
+      "lyDoChuaChot": "DIEM_MO_HO",
       "lyDo": "Chưa tự chốt bieu:410712 (NGHIA_THUONG): cần xác minh dữ kiện hàng hóa theo các điều kiện trên đường đi và phân biệt với các nhánh anh em.",
       "cauHoi": "Hàng hóa có phải là da thuộc đã được gia công thêm sau khi thuộc hoặc làm mộc (hoặc da giấy), không có lông, đã hoặc chưa xẻ không? Da thuộc hoặc da giấy có nguồn gốc từ động vật họ trâu bò (kể cả trâu) hoặc động vật họ ngựa không? Hàng hóa có phải là da thuộc nhóm 41.14 (da thuộc dầu, da láng, da láng bằng màng mỏng được tạo trước, da nhũ kim loại) không? Hàng hóa có phải là da sống chưa làm thành da giấy (41.01) hoặc da thuộc/da mộc chưa được gia công thêm (41.04) không? Hàng hóa có phải là da vụn và phế liệu khác từ da thuộc không phù hợp dùng cho sản xuất hàng da thuộc nhóm 41.15 không? Hàng hóa có phải là da vụn hoặc phế liệu tương tự từ da sống thuộc nhóm 05.11 không? Hàng hóa có phải là da chim hoặc các phần da chim còn lông vũ hoặc lông tơ thuộc nhóm 05.05 hoặc nhóm 67.01 không? Hàng hóa có phải là da sống còn lông đã thuộc hoặc chuội thuộc Chương 43 không? Hàng hóa có phải là miếng da thuộc đã được cắt thành các hình dạng đặc biệt thuộc Chương 42 hoặc Chương 64 không? Da thuộc hoặc da giấy ở dạng da nguyên con phải không? Da nguyên con là da váng có mặt cật (lớp ngoài cùng có mặt cật sau khi lạng xẻ) phải không?",
       "dieuKienIds": [
@@ -1136,7 +1134,7 @@
       "ten": "- - Loại khác",
       "laLoaiKhac": true,
       "ketQua": "CHƯA ĐỦ DỮ KIỆN",
-      "lyDoChuaChot": "NGHIA_THUONG",
+      "lyDoChuaChot": "DIEM_MO_HO",
       "lyDo": "Chưa tự chốt bieu:410719 (NGHIA_THUONG): cần xác minh dữ kiện hàng hóa theo các điều kiện trên đường đi và phân biệt với các nhánh anh em.",
       "cauHoi": "Hàng hóa có phải là da thuộc đã được gia công thêm sau khi thuộc hoặc làm mộc (hoặc da giấy), không có lông, đã hoặc chưa xẻ không? Da thuộc hoặc da giấy có nguồn gốc từ động vật họ trâu bò (kể cả trâu) hoặc động vật họ ngựa không? Hàng hóa có phải là da thuộc nhóm 41.14 (da thuộc dầu, da láng, da láng bằng màng mỏng được tạo trước, da nhũ kim loại) không? Hàng hóa có phải là da sống chưa làm thành da giấy (41.01) hoặc da thuộc/da mộc chưa được gia công thêm (41.04) không? Hàng hóa có phải là da vụn và phế liệu khác từ da thuộc không phù hợp dùng cho sản xuất hàng da thuộc nhóm 41.15 không? Hàng hóa có phải là da vụn hoặc phế liệu tương tự từ da sống thuộc nhóm 05.11 không? Hàng hóa có phải là da chim hoặc các phần da chim còn lông vũ hoặc lông tơ thuộc nhóm 05.05 hoặc nhóm 67.01 không? Hàng hóa có phải là da sống còn lông đã thuộc hoặc chuội thuộc Chương 43 không? Hàng hóa có phải là miếng da thuộc đã được cắt thành các hình dạng đặc biệt thuộc Chương 42 hoặc Chương 64 không? Da thuộc hoặc da giấy ở dạng da nguyên con phải không? Da nguyên con có phải là da cật chưa xẻ (4107.11) không? Da nguyên con có phải là da váng có mặt cật (4107.12) không?",
       "dieuKienIds": [
@@ -1253,7 +1251,7 @@
       "ten": "- - Da cật, chưa xẻ",
       "laLoaiKhac": false,
       "ketQua": "CHƯA ĐỦ DỮ KIỆN",
-      "lyDoChuaChot": "NGHIA_THUONG",
+      "lyDoChuaChot": "DIEM_MO_HO",
       "lyDo": "Chưa tự chốt bieu:410791 (NGHIA_THUONG): cần xác minh dữ kiện hàng hóa theo các điều kiện trên đường đi và phân biệt với các nhánh anh em.",
       "cauHoi": "Hàng hóa có phải là da thuộc đã được gia công thêm sau khi thuộc hoặc làm mộc (hoặc da giấy), không có lông, đã hoặc chưa xẻ không? Da thuộc hoặc da giấy có nguồn gốc từ động vật họ trâu bò (kể cả trâu) hoặc động vật họ ngựa không? Hàng hóa có phải là da thuộc nhóm 41.14 (da thuộc dầu, da láng, da láng bằng màng mỏng được tạo trước, da nhũ kim loại) không? Hàng hóa có phải là da sống chưa làm thành da giấy (41.01) hoặc da thuộc/da mộc chưa được gia công thêm (41.04) không? Hàng hóa có phải là da vụn và phế liệu khác từ da thuộc không phù hợp dùng cho sản xuất hàng da thuộc nhóm 41.15 không? Hàng hóa có phải là da vụn hoặc phế liệu tương tự từ da sống thuộc nhóm 05.11 không? Hàng hóa có phải là da chim hoặc các phần da chim còn lông vũ hoặc lông tơ thuộc nhóm 05.05 hoặc nhóm 67.01 không? Hàng hóa có phải là da sống còn lông đã thuộc hoặc chuội thuộc Chương 43 không? Hàng hóa có phải là miếng da thuộc đã được cắt thành các hình dạng đặc biệt thuộc Chương 42 hoặc Chương 64 không? Da thuộc hoặc da giấy có ở dạng từng phần (kể cả nửa con, lườn, vai, mông, khuỷu, bụng, dải...) không phải da nguyên con không? Da thuộc hoặc da giấy có phải là da nguyên con (4107.1) không? Da không nguyên con (kể cả nửa con) là da cật chưa lạng xẻ phải không?",
       "dieuKienIds": [
@@ -1370,7 +1368,7 @@
       "ten": "- - Da váng có mặt cật (da lộn)",
       "laLoaiKhac": false,
       "ketQua": "CHƯA ĐỦ DỮ KIỆN",
-      "lyDoChuaChot": "NGHIA_THUONG",
+      "lyDoChuaChot": "DIEM_MO_HO",
       "lyDo": "Chưa tự chốt bieu:410792 (NGHIA_THUONG): cần xác minh dữ kiện hàng hóa theo các điều kiện trên đường đi và phân biệt với các nhánh anh em.",
       "cauHoi": "Hàng hóa có phải là da thuộc đã được gia công thêm sau khi thuộc hoặc làm mộc (hoặc da giấy), không có lông, đã hoặc chưa xẻ không? Da thuộc hoặc da giấy có nguồn gốc từ động vật họ trâu bò (kể cả trâu) hoặc động vật họ ngựa không? Hàng hóa có phải là da thuộc nhóm 41.14 (da thuộc dầu, da láng, da láng bằng màng mỏng được tạo trước, da nhũ kim loại) không? Hàng hóa có phải là da sống chưa làm thành da giấy (41.01) hoặc da thuộc/da mộc chưa được gia công thêm (41.04) không? Hàng hóa có phải là da vụn và phế liệu khác từ da thuộc không phù hợp dùng cho sản xuất hàng da thuộc nhóm 41.15 không? Hàng hóa có phải là da vụn hoặc phế liệu tương tự từ da sống thuộc nhóm 05.11 không? Hàng hóa có phải là da chim hoặc các phần da chim còn lông vũ hoặc lông tơ thuộc nhóm 05.05 hoặc nhóm 67.01 không? Hàng hóa có phải là da sống còn lông đã thuộc hoặc chuội thuộc Chương 43 không? Hàng hóa có phải là miếng da thuộc đã được cắt thành các hình dạng đặc biệt thuộc Chương 42 hoặc Chương 64 không? Da thuộc hoặc da giấy có ở dạng từng phần (kể cả nửa con, lườn, vai, mông, khuỷu, bụng, dải...) không phải da nguyên con không? Da thuộc hoặc da giấy có phải là da nguyên con (4107.1) không? Da không nguyên con (kể cả nửa con) là da váng có mặt cật (lớp ngoài cùng có mặt cật sau khi lạng xẻ) phải không?",
       "dieuKienIds": [
@@ -1487,7 +1485,7 @@
       "ten": "- - Loại khác",
       "laLoaiKhac": true,
       "ketQua": "CHƯA ĐỦ DỮ KIỆN",
-      "lyDoChuaChot": "NGHIA_THUONG",
+      "lyDoChuaChot": "DIEM_MO_HO",
       "lyDo": "Chưa tự chốt bieu:410799 (NGHIA_THUONG): cần xác minh dữ kiện hàng hóa theo các điều kiện trên đường đi và phân biệt với các nhánh anh em.",
       "cauHoi": "Hàng hóa có phải là da thuộc đã được gia công thêm sau khi thuộc hoặc làm mộc (hoặc da giấy), không có lông, đã hoặc chưa xẻ không? Da thuộc hoặc da giấy có nguồn gốc từ động vật họ trâu bò (kể cả trâu) hoặc động vật họ ngựa không? Hàng hóa có phải là da thuộc nhóm 41.14 (da thuộc dầu, da láng, da láng bằng màng mỏng được tạo trước, da nhũ kim loại) không? Hàng hóa có phải là da sống chưa làm thành da giấy (41.01) hoặc da thuộc/da mộc chưa được gia công thêm (41.04) không? Hàng hóa có phải là da vụn và phế liệu khác từ da thuộc không phù hợp dùng cho sản xuất hàng da thuộc nhóm 41.15 không? Hàng hóa có phải là da vụn hoặc phế liệu tương tự từ da sống thuộc nhóm 05.11 không? Hàng hóa có phải là da chim hoặc các phần da chim còn lông vũ hoặc lông tơ thuộc nhóm 05.05 hoặc nhóm 67.01 không? Hàng hóa có phải là da sống còn lông đã thuộc hoặc chuội thuộc Chương 43 không? Hàng hóa có phải là miếng da thuộc đã được cắt thành các hình dạng đặc biệt thuộc Chương 42 hoặc Chương 64 không? Da thuộc hoặc da giấy có ở dạng từng phần (kể cả nửa con, lườn, vai, mông, khuỷu, bụng, dải...) không phải da nguyên con không? Da thuộc hoặc da giấy có phải là da nguyên con (4107.1) không? Da không nguyên con có phải là da cật chưa xẻ (4107.91) không? Da không nguyên con có phải là da váng có mặt cật (4107.92) không?",
       "dieuKienIds": [
@@ -1607,7 +1605,7 @@
       "ten": "- - Da cật, chưa xẻ",
       "laLoaiKhac": false,
       "ketQua": "CHƯA ĐỦ DỮ KIỆN",
-      "lyDoChuaChot": "NGHIA_THUONG",
+      "lyDoChuaChot": "DIEM_MO_HO",
       "lyDo": "Chưa tự chốt bieu:41071100 (NGHIA_THUONG): cần xác minh dữ kiện hàng hóa theo các điều kiện trên đường đi và phân biệt với các nhánh anh em.",
       "cauHoi": "Hàng hóa có phải là da thuộc đã được gia công thêm sau khi thuộc hoặc làm mộc (hoặc da giấy), không có lông, đã hoặc chưa xẻ không? Da thuộc hoặc da giấy có nguồn gốc từ động vật họ trâu bò (kể cả trâu) hoặc động vật họ ngựa không? Hàng hóa có phải là da thuộc nhóm 41.14 (da thuộc dầu, da láng, da láng bằng màng mỏng được tạo trước, da nhũ kim loại) không? Hàng hóa có phải là da sống chưa làm thành da giấy (41.01) hoặc da thuộc/da mộc chưa được gia công thêm (41.04) không? Hàng hóa có phải là da vụn và phế liệu khác từ da thuộc không phù hợp dùng cho sản xuất hàng da thuộc nhóm 41.15 không? Hàng hóa có phải là da vụn hoặc phế liệu tương tự từ da sống thuộc nhóm 05.11 không? Hàng hóa có phải là da chim hoặc các phần da chim còn lông vũ hoặc lông tơ thuộc nhóm 05.05 hoặc nhóm 67.01 không? Hàng hóa có phải là da sống còn lông đã thuộc hoặc chuội thuộc Chương 43 không? Hàng hóa có phải là miếng da thuộc đã được cắt thành các hình dạng đặc biệt thuộc Chương 42 hoặc Chương 64 không? Da thuộc hoặc da giấy ở dạng da nguyên con phải không? Da nguyên con là da cật chưa lạng xẻ phải không? Da nguyên con là da cật chưa lạng xẻ phải không?",
       "dieuKienIds": [
@@ -1724,7 +1722,7 @@
       "ten": "- - Da váng có mặt cật (da lộn)",
       "laLoaiKhac": false,
       "ketQua": "CHƯA ĐỦ DỮ KIỆN",
-      "lyDoChuaChot": "NGHIA_THUONG",
+      "lyDoChuaChot": "DIEM_MO_HO",
       "lyDo": "Chưa tự chốt bieu:41071200 (NGHIA_THUONG): cần xác minh dữ kiện hàng hóa theo các điều kiện trên đường đi và phân biệt với các nhánh anh em.",
       "cauHoi": "Hàng hóa có phải là da thuộc đã được gia công thêm sau khi thuộc hoặc làm mộc (hoặc da giấy), không có lông, đã hoặc chưa xẻ không? Da thuộc hoặc da giấy có nguồn gốc từ động vật họ trâu bò (kể cả trâu) hoặc động vật họ ngựa không? Hàng hóa có phải là da thuộc nhóm 41.14 (da thuộc dầu, da láng, da láng bằng màng mỏng được tạo trước, da nhũ kim loại) không? Hàng hóa có phải là da sống chưa làm thành da giấy (41.01) hoặc da thuộc/da mộc chưa được gia công thêm (41.04) không? Hàng hóa có phải là da vụn và phế liệu khác từ da thuộc không phù hợp dùng cho sản xuất hàng da thuộc nhóm 41.15 không? Hàng hóa có phải là da vụn hoặc phế liệu tương tự từ da sống thuộc nhóm 05.11 không? Hàng hóa có phải là da chim hoặc các phần da chim còn lông vũ hoặc lông tơ thuộc nhóm 05.05 hoặc nhóm 67.01 không? Hàng hóa có phải là da sống còn lông đã thuộc hoặc chuội thuộc Chương 43 không? Hàng hóa có phải là miếng da thuộc đã được cắt thành các hình dạng đặc biệt thuộc Chương 42 hoặc Chương 64 không? Da thuộc hoặc da giấy ở dạng da nguyên con phải không? Da nguyên con là da váng có mặt cật (lớp ngoài cùng có mặt cật sau khi lạng xẻ) phải không? Da nguyên con là da váng có mặt cật (lớp ngoài cùng có mặt cật sau khi lạng xẻ) phải không?",
       "dieuKienIds": [
@@ -1960,7 +1958,7 @@
       "ten": "- - Da cật, chưa xẻ",
       "laLoaiKhac": false,
       "ketQua": "CHƯA ĐỦ DỮ KIỆN",
-      "lyDoChuaChot": "NGHIA_THUONG",
+      "lyDoChuaChot": "DIEM_MO_HO",
       "lyDo": "Chưa tự chốt bieu:41079100 (NGHIA_THUONG): cần xác minh dữ kiện hàng hóa theo các điều kiện trên đường đi và phân biệt với các nhánh anh em.",
       "cauHoi": "Hàng hóa có phải là da thuộc đã được gia công thêm sau khi thuộc hoặc làm mộc (hoặc da giấy), không có lông, đã hoặc chưa xẻ không? Da thuộc hoặc da giấy có nguồn gốc từ động vật họ trâu bò (kể cả trâu) hoặc động vật họ ngựa không? Hàng hóa có phải là da thuộc nhóm 41.14 (da thuộc dầu, da láng, da láng bằng màng mỏng được tạo trước, da nhũ kim loại) không? Hàng hóa có phải là da sống chưa làm thành da giấy (41.01) hoặc da thuộc/da mộc chưa được gia công thêm (41.04) không? Hàng hóa có phải là da vụn và phế liệu khác từ da thuộc không phù hợp dùng cho sản xuất hàng da thuộc nhóm 41.15 không? Hàng hóa có phải là da vụn hoặc phế liệu tương tự từ da sống thuộc nhóm 05.11 không? Hàng hóa có phải là da chim hoặc các phần da chim còn lông vũ hoặc lông tơ thuộc nhóm 05.05 hoặc nhóm 67.01 không? Hàng hóa có phải là da sống còn lông đã thuộc hoặc chuội thuộc Chương 43 không? Hàng hóa có phải là miếng da thuộc đã được cắt thành các hình dạng đặc biệt thuộc Chương 42 hoặc Chương 64 không? Da thuộc hoặc da giấy có ở dạng từng phần (kể cả nửa con, lườn, vai, mông, khuỷu, bụng, dải...) không phải da nguyên con không? Da thuộc hoặc da giấy có phải là da nguyên con (4107.1) không? Da không nguyên con (kể cả nửa con) là da cật chưa lạng xẻ phải không? Da không nguyên con (kể cả nửa con) là da cật chưa lạng xẻ phải không?",
       "dieuKienIds": [
@@ -2078,7 +2076,7 @@
       "ten": "- - Da váng có mặt cật (da lộn)",
       "laLoaiKhac": false,
       "ketQua": "CHƯA ĐỦ DỮ KIỆN",
-      "lyDoChuaChot": "NGHIA_THUONG",
+      "lyDoChuaChot": "DIEM_MO_HO",
       "lyDo": "Chưa tự chốt bieu:41079200 (NGHIA_THUONG): cần xác minh dữ kiện hàng hóa theo các điều kiện trên đường đi và phân biệt với các nhánh anh em.",
       "cauHoi": "Hàng hóa có phải là da thuộc đã được gia công thêm sau khi thuộc hoặc làm mộc (hoặc da giấy), không có lông, đã hoặc chưa xẻ không? Da thuộc hoặc da giấy có nguồn gốc từ động vật họ trâu bò (kể cả trâu) hoặc động vật họ ngựa không? Hàng hóa có phải là da thuộc nhóm 41.14 (da thuộc dầu, da láng, da láng bằng màng mỏng được tạo trước, da nhũ kim loại) không? Hàng hóa có phải là da sống chưa làm thành da giấy (41.01) hoặc da thuộc/da mộc chưa được gia công thêm (41.04) không? Hàng hóa có phải là da vụn và phế liệu khác từ da thuộc không phù hợp dùng cho sản xuất hàng da thuộc nhóm 41.15 không? Hàng hóa có phải là da vụn hoặc phế liệu tương tự từ da sống thuộc nhóm 05.11 không? Hàng hóa có phải là da chim hoặc các phần da chim còn lông vũ hoặc lông tơ thuộc nhóm 05.05 hoặc nhóm 67.01 không? Hàng hóa có phải là da sống còn lông đã thuộc hoặc chuội thuộc Chương 43 không? Hàng hóa có phải là miếng da thuộc đã được cắt thành các hình dạng đặc biệt thuộc Chương 42 hoặc Chương 64 không? Da thuộc hoặc da giấy có ở dạng từng phần (kể cả nửa con, lườn, vai, mông, khuỷu, bụng, dải...) không phải da nguyên con không? Da thuộc hoặc da giấy có phải là da nguyên con (4107.1) không? Da không nguyên con (kể cả nửa con) là da váng có mặt cật (lớp ngoài cùng có mặt cật sau khi lạng xẻ) phải không? Da không nguyên con (kể cả nửa con) là da váng có mặt cật (lớp ngoài cùng có mặt cật sau khi lạng xẻ) phải không?",
       "dieuKienIds": [
@@ -2196,7 +2194,7 @@
       "ten": "- - Loại khác",
       "laLoaiKhac": true,
       "ketQua": "CHƯA ĐỦ DỮ KIỆN",
-      "lyDoChuaChot": "NGHIA_THUONG",
+      "lyDoChuaChot": "DIEM_MO_HO",
       "lyDo": "Chưa tự chốt bieu:41079900 (NGHIA_THUONG): cần xác minh dữ kiện hàng hóa theo các điều kiện trên đường đi và phân biệt với các nhánh anh em.",
       "cauHoi": "Hàng hóa có phải là da thuộc đã được gia công thêm sau khi thuộc hoặc làm mộc (hoặc da giấy), không có lông, đã hoặc chưa xẻ không? Da thuộc hoặc da giấy có nguồn gốc từ động vật họ trâu bò (kể cả trâu) hoặc động vật họ ngựa không? Hàng hóa có phải là da thuộc nhóm 41.14 (da thuộc dầu, da láng, da láng bằng màng mỏng được tạo trước, da nhũ kim loại) không? Hàng hóa có phải là da sống chưa làm thành da giấy (41.01) hoặc da thuộc/da mộc chưa được gia công thêm (41.04) không? Hàng hóa có phải là da vụn và phế liệu khác từ da thuộc không phù hợp dùng cho sản xuất hàng da thuộc nhóm 41.15 không? Hàng hóa có phải là da vụn hoặc phế liệu tương tự từ da sống thuộc nhóm 05.11 không? Hàng hóa có phải là da chim hoặc các phần da chim còn lông vũ hoặc lông tơ thuộc nhóm 05.05 hoặc nhóm 67.01 không? Hàng hóa có phải là da sống còn lông đã thuộc hoặc chuội thuộc Chương 43 không? Hàng hóa có phải là miếng da thuộc đã được cắt thành các hình dạng đặc biệt thuộc Chương 42 hoặc Chương 64 không? Da thuộc hoặc da giấy có ở dạng từng phần (kể cả nửa con, lườn, vai, mông, khuỷu, bụng, dải...) không phải da nguyên con không? Da thuộc hoặc da giấy có phải là da nguyên con (4107.1) không? Da không nguyên con có phải là da cật chưa xẻ (4107.91) không? Da không nguyên con có phải là da váng có mặt cật (4107.92) không? Da không nguyên con có phải là da cật chưa xẻ (4107.91.00) không? Da không nguyên con có phải là da váng có mặt cật (4107.92.00) không?",
       "dieuKienIds": [
